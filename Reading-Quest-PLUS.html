@@ -1,0 +1,798 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#14334a"><meta name="apple-mobile-web-app-capable" content="yes"><title>Reading Quest PLUS • Adventure Academy</title><style>
+:root{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:#18364c;background:#edf8ff;--ink:#18364c;--blue:#216ac4;--purple:#6e43c8;--mint:#e2fbeb;--line:#d9e8ef;--paper:#fff;--accent:#ffcb52}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 5% 0,#c6f4ef 0,transparent 35%),radial-gradient(ellipse at 95% 10%,#e7d8ff 0,transparent 40%),#edf8ff}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:15px;padding:12px 17px;font-weight:800;min-height:44px;background:#e8f1fa;color:var(--ink)}button:hover{filter:brightness(.96)}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #f0a83e;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:#2566c8;color:white;box-shadow:0 4px 0 #174e99}.secondary{background:#fff;border:2px solid #cbdbea}.purple{background:#7349c9;color:white}.green{background:#d9f8e7;color:#116344}.danger{background:#ffe4e4;color:#9e2f39}.top{background:#14334a;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:13px max(20px,calc((100% - 1100px)/2));gap:12px;flex-wrap:wrap}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:white;font-size:21px;font-weight:900;line-height:1.05}.logo{font-size:34px}.brand small{display:block;letter-spacing:2px;font-size:10px;margin-top:5px;color:#b0e9e2}nav{display:flex;gap:8px}.navbtn{background:#234b65;color:white;font-size:14px;padding:9px 13px}main{max-width:1100px;margin:auto;padding:26px 20px 40px}footer{text-align:center;color:#557084;font-size:13px;padding:15px 20px 30px}.hero{border-radius:30px;overflow:hidden;background:linear-gradient(125deg,#174f95,#6c42ae 78%,#a955bb);color:white;display:grid;grid-template-columns:1.5fr 1fr;min-height:295px;padding:30px;position:relative;isolation:isolate;box-shadow:0 10px 30px #2c519d25}.hero h1{font-size:clamp(30px,5vw,49px);line-height:1.02;margin:12px 0}.hero p{font-size:18px;max-width:490px;line-height:1.5;color:#f2ebff}.hero-art{align-self:center;justify-self:center;width:100%;max-width:310px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:900;color:#8aebda}.hero .primary{background:#ffcf5f;color:#17364d;box-shadow:0 4px 0 #d18927}.hero .secondary{background:#ffffff22;color:white;border-color:#ffffff70}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:28px 0 12px}.section-head h2{margin:0;font-size:24px}.muted{color:#60798a;font-size:14px;line-height:1.5}.panel{padding:22px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 5px 16px #284c7210;margin:14px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.worlds{grid-template-columns:repeat(4,minmax(0,1fr))}.world{position:relative;text-align:left;background:var(--world);border:2px solid #fff;border-radius:21px;min-height:150px;padding:19px;display:flex;flex-direction:column;gap:6px;box-shadow:0 4px 0 #0000000d}.world.active{outline:3px solid #266cce;border-color:#fff}.world .emoji{font-size:42px}.world strong{font-size:18px}.world small{font-size:13px;font-weight:500}.world .check{position:absolute;right:12px;top:12px;background:#fff;padding:5px;border-radius:50%;color:#216ac4}.badge{display:inline-block;background:#e7f2ff;border-radius:99px;padding:6px 10px;font-size:12px;font-weight:800;color:#245f9f}.pill{background:#ffffff20;color:#fff}.quest{display:flex;gap:12px;align-items:flex-start;text-align:left;background:white;border:1px solid var(--line);padding:15px;min-height:104px;box-shadow:0 3px 0 #dce8ef}.quest .emoji{background:#eaf3ff;padding:10px;font-size:24px;border-radius:14px}.quest strong{display:block;font-size:16px}.quest small{display:block;color:#60798a;font-size:13px;font-weight:500;margin-top:5px}.quest .status{font-size:12px;color:#517b8c;margin-top:7px}.quest.done .status{color:#187348}.progress{height:12px;border-radius:999px;overflow:hidden;background:#e3edf3}.progress>div{height:100%;border-radius:999px;background:linear-gradient(90deg,#36b99b,#63a9e6);transition:width .2s}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}label{display:block;font-weight:800;margin:0 0 5px;font-size:14px}input:not([type=checkbox]),select,textarea{width:100%;background:white;border:1px solid #bfcfdb;border-radius:12px;padding:10px;color:var(--ink)}textarea{min-height:75px;resize:vertical}.assessment{max-width:790px;margin:0 auto}.test-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.test-top h2{margin:0;font-size:22px}.testcard{background:white;border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:0 8px 25px #1b426416}.stimulus{min-height:140px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(38px,9vw,74px);font-weight:850;letter-spacing:var(--spacing,0);line-height:1.2;white-space:pre-wrap;overflow-wrap:anywhere}.prompt{text-align:center;color:#466275;font-weight:700;font-size:18px}.passage{font-size:var(--readsize,24px);line-height:1.7;letter-spacing:var(--spacing,0);max-width:65ch;margin:15px auto;white-space:pre-line}.passage.focus{max-width:32ch}.choicegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.choice{font-size:20px;background:#edf4ff;border:2px solid #d5e3f8;text-align:left;min-height:65px}.choice.selected{background:#dceaff;border-color:#3775c9}.parent{border:1px solid #c9dbe8;border-radius:17px;background:#f7fbff;padding:15px;margin-top:18px}.parent summary{font-weight:800;cursor:pointer}.scorebuttons{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.scorebuttons button{font-size:14px}.timer{font-size:30px;font-weight:900;font-variant-numeric:tabular-nums;text-align:center;margin:12px}.ran{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:15px 0;text-align:center;font-size:32px}.ran span{min-width:0;background:#f4f8fc;border-radius:8px;padding:5px}.toast{border-radius:12px;padding:12px;background:#f0f8ff;color:#315975;margin:12px 0}.resultrow{display:grid;grid-template-columns:minmax(120px,1fr) 1fr minmax(85px,auto);align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #e8eef3}.resultrow .progress{height:8px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.metric{background:#ecf5ff;border-radius:16px;padding:14px}.metric strong{display:block;font-size:28px}.log{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid #deebf2;vertical-align:top}th{background:#f0f7fc}.note{border-left:4px solid #e4a437;padding:12px 14px;background:#fff8e5;border-radius:8px;font-size:14px;line-height:1.5}.hidden{display:none!important}.center{text-align:center}.bigemoji{font-size:72px}.story-head{display:flex;align-items:center;gap:12px}.story-head h2{margin:0}.interest{display:flex;gap:8px;flex-wrap:wrap}.interest button{font-size:24px}.interest button.active{outline:3px solid #2566c8}.dark{--ink:#f3f6ff;--paper:#142c40;--line:#395168;background:#10273a;color:#e8f4ff}.dark .panel,.dark .testcard,.dark .quest,.dark .parent{background:#1b364c;border-color:#3b576d;color:#f1f5ff}.dark .muted,.dark .prompt,.dark .quest small{color:#bed4e3}.dark .note,.dark .toast,.dark .metric{color:#16364b}.dark .world{color:#18364c}.dark .stimulus,.dark .passage{color:#fff}@media(max-width:650px){main{padding:14px 12px}.hero{grid-template-columns:1fr;padding:22px}.hero-art{max-width:180px;grid-row:1}.hero h1{font-size:36px}.worlds{grid-template-columns:1fr 1fr}.world{min-height:128px;padding:12px}.world .emoji{font-size:34px}.grid{grid-template-columns:1fr 1fr}.quest{flex-direction:column}.testcard{padding:16px}.choicegrid{grid-template-columns:1fr}.ran{font-size:25px;gap:5px}.resultrow{grid-template-columns:1fr 95px}.resultrow .progress{grid-column:1/-1;grid-row:2}.metrics{grid-template-columns:1fr 1fr}.top{padding:12px}.navbtn{font-size:12px;padding:8px}}@media(max-width:365px){.grid{grid-template-columns:1fr}.top{justify-content:center}}@media print{body{background:white!important;color:black!important}.top,footer,.no-print,button,input,select,textarea{display:none!important}main{max-width:none;padding:0}.panel{border:1px solid #bbb;box-shadow:none;break-inside:avoid}.log{overflow:visible}th,td{padding:5px;font-size:11px}.progress{print-color-adjust:exact}.note{background:#fff}.resultrow{break-inside:avoid}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Companion habitat and short, participation-only celebrations. */
+.pet-home{display:grid;grid-template-columns:minmax(240px, .85fr) minmax(0,1.3fr);gap:24px;align-items:center;padding:17px}
+.pet-habitat{position:relative;isolation:isolate;overflow:hidden;min-height:275px;display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:19px;padding:16px;background:radial-gradient(circle at 85% 18%,#fff9c5 0 12%,transparent 13%),radial-gradient(circle at 12% 90%,#ffffff95 0 16%,transparent 17%),linear-gradient(160deg,var(--pet-sky),var(--pet-ground));color:#303852}
+.pet-habitat:before{content:"";position:absolute;inset:67% -5% -9%;z-index:-1;border-radius:50% 60% 0 0;background:#ffffff65;transform:rotate(-5deg)}
+.pet-habitat-label{font-size:11px;letter-spacing:1.8px;font-weight:900;position:absolute;top:13px;left:13px;color:#454761}
+.pet-creature{position:relative;width:100%;max-width:250px;margin:9px auto;flex-shrink:0}.pet-art{display:block;width:100%;height:auto;overflow:visible}.pet-body{transform-origin:50% 90%;transform-box:fill-box}.pet-stage-chip{background:#fffffff0;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:900;box-shadow:0 2px 8px #33385219;z-index:1;text-align:center}
+.pet-info{min-width:0}.pet-info .pet-name{font-size:32px;line-height:1;margin:9px 0;overflow-wrap:anywhere}.pet-bubble{padding:13px 16px;border-radius:16px;border:2px solid #d1def0;background:white;color:#314d72;font-weight:700;font-size:18px;line-height:1.4;max-width:100%;overflow-wrap:anywhere}.pet-progress-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;margin:13px 0 8px}.pet-progress-head span{color:#687d92;font-size:13px}.pet-rule{margin:10px 0 15px}.pet-info .actions button{flex:0 1 auto}.pet-sparkles{position:absolute;inset:0;pointer-events:none}.pet-sparkles span{position:absolute;left:var(--x);top:var(--y);font-size:23px;color:#f4c051;text-shadow:0 1px 1px #b6833c;opacity:0;transform:scale(.2)}
+.pet-celebrating .pet-body{animation:pet-hop 1.5s ease-in-out both}.pet-celebrating .pet-eyes{animation:pet-blink 1.5s linear both;transform-origin:center;transform-box:fill-box}.pet-celebrating .pet-tail,.pet-celebrating .pet-wing{animation:pet-wiggle .45s ease-in-out 3;transform-origin:center;transform-box:fill-box}.pet-celebrating .pet-sparkles span{animation:pet-sparkle 1.3s ease-out both;animation-delay:calc(var(--i) * 45ms)}
+@keyframes pet-hop{0%,100%{transform:translateY(0) rotate(0)}16%,55%{transform:translateY(-20px) rotate(-4deg)}35%,78%{transform:translateY(0) rotate(3deg)}}
+@keyframes pet-blink{0%,12%,24%,85%,100%{transform:scaleY(1)}18%,90%{transform:scaleY(.12)}}
+@keyframes pet-wiggle{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+@keyframes pet-sparkle{0%{opacity:0;transform:scale(.2) translateY(5px)}25%{opacity:1;transform:scale(1.15) translateY(-5px)}90%,100%{opacity:0;transform:scale(.75) translateY(-30px)}}
+.pet-mini{display:flex;align-items:center;gap:12px;margin:15px auto;padding:8px 12px;border:1px solid #d6dfef;background:#f2f1ff;color:#303852;border-radius:18px;max-width:470px;text-align:left}.pet-mini>.pet-art{width:92px;flex-shrink:0}.pet-mini p{margin:5px 0 9px;font-weight:650;font-size:14px}.pet-mini button{font-size:13px;padding:6px 12px;min-height:36px}.pet-mini strong{font-size:18px}
+.pet-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pet-choice{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;background:linear-gradient(#fff,var(--pet-sky));border:3px solid transparent;color:#303852}.pet-choice.chosen{border-color:#366bd0;box-shadow:0 3px 0 #366bd0}.pet-choice .pet-art{max-width:180px}.pet-choice strong{font-size:17px}.pet-choice small{font-weight:500;text-align:center;font-size:13px;line-height:1.4;margin-top:5px}.pet-settings label{font-size:16px;font-weight:650;display:flex;gap:9px;align-items:center;margin:10px 0}.pet-settings input{width:20px;height:20px;flex-shrink:0;accent-color:#6e43c8}.pet-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pet-stage{border-radius:16px;border:1px solid #d4dfed;background:#f3f7fb;padding:13px;color:#536676;display:flex;flex-direction:column;gap:5px}.pet-stage.unlocked{background:#e8f8ef;border-color:#9bd7b3;color:#225e43}.pet-stage span{font-size:26px}.pet-stage small{font-size:13px}.pet-celebration h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:13px 0;overflow-wrap:anywhere}.celebration-habitat{min-height:290px;margin:18px auto;max-width:440px}.celebration-habitat .pet-creature{max-width:260px}.pet-milestone{max-width:440px;margin:15px auto;display:grid;gap:7px}.pet-milestone small{font-size:14px;color:#637b8a}.pet-celebration .pet-bubble{max-width:500px;margin:15px auto}.dark .pet-progress-head span,.dark .pet-milestone small{color:#bed4e3}.dark .pet-settings label{color:#e8f4ff}.pet-no-motion *{animation:none!important}.pet-no-motion .pet-sparkles{display:none}
+@media(max-width:650px){.pet-home{grid-template-columns:1fr;padding:13px;gap:12px}.pet-habitat{min-height:230px}.pet-creature{max-width:200px}.pet-home .pet-info{padding:2px 4px 4px}.pet-info .pet-name{font-size:27px}.pet-choices{grid-template-columns:1fr;gap:9px}.pet-choice{display:grid;grid-template-columns:105px minmax(0,1fr);text-align:left;gap:4px 8px}.pet-choice .pet-art{grid-row:span 2}.pet-choice small{text-align:left}.pet-stages{grid-template-columns:1fr 1fr}.celebration-habitat{min-height:250px}.pet-progress-head strong{font-size:14px}.pet-mini>.pet-art{width:70px}.pet-mini p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.pet-celebrating *{animation:none!important}.pet-sparkles{display:none}}
+@media print{.pet-home,.pet-mini,.pet-celebration,.pet-edit{display:none!important}}
+
+/* ===== PLUS additions ===== */
+button{min-height:48px;touch-action:manipulation}
+button.big{font-size:19px;padding:14px 22px}button.small{min-height:38px;padding:7px 12px;font-size:14px}
+.bigin{font-size:24px!important;padding:12px!important;font-weight:700}
+.badge.big{font-size:15px;padding:8px 14px}
+.progress.tall{height:18px}
+.stars{background:linear-gradient(120deg,#fff8dc,#ffeefe)}
+.badgerow{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.bdg{font-size:28px;filter:grayscale(1);opacity:.3}.bdg.on{filter:none;opacity:1}
+.trophies{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.trophy{border:2px solid #e0e7ef;border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:4px;background:#f6f8fa;opacity:.55}.trophy.on{opacity:1;background:#fff8d9;border-color:#ffd35a}.trophy span{font-size:34px}.trophy small{color:#60798a}
+#praise{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px) scale(.8);opacity:0;pointer-events:none;z-index:99;background:linear-gradient(120deg,#ffcf5f,#ff8cc6,#9a82ff);color:#1b2350;border-radius:22px;padding:14px 26px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 30px #0003;transition:all .35s cubic-bezier(.3,1.6,.5,1);flex-wrap:wrap;justify-content:center;max-width:92vw}
+#praise.show{opacity:1;transform:translate(-50%,0) scale(1)}#praise .pe{font-size:38px}#praise strong{font-size:28px}#praise .pts{background:#fff;border-radius:99px;padding:4px 12px;font-weight:900}#praise small{flex-basis:100%;text-align:center;font-weight:900;font-size:18px}
+.target{display:flex;gap:10px;align-items:baseline;background:#eef7ff;border-radius:12px;padding:10px 14px}.target span{font-size:13px;color:#60798a;font-weight:800;text-transform:uppercase}.target b{font-size:26px}
+.behaviors{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chip{background:#fff;border:2px solid #cbdbea;border-radius:99px;font-size:14px;padding:6px 12px;min-height:40px;font-weight:700}.chip.on{background:#ffe9a8;border-color:#e4a437}
+.autocheck{background:#f4fbf6;border:1px dashed #9bd7b3;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:15px}.autocheck ul{margin:6px 0 0 18px;padding:0}.okline{color:#187348;font-weight:800}
+.scorebuttons .suggest{outline:3px solid #f0a83e;outline-offset:2px}
+details.sub{margin:8px 0}details.sub summary{font-size:14px;color:#60798a;cursor:pointer}
+.tapwords{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0;line-height:1}.tw{min-height:40px;padding:6px 9px;font-size:17px;font-weight:600;background:#fff;border:1px solid #cbdbea;border-radius:9px}.tw.err{background:#ffd9dc;border-color:#d9505d;text-decoration:line-through}.tw.last{background:#d6f5ff;border-color:#2a8ac4;box-shadow:inset 0 -4px 0 #2a8ac4}
+.mtable input,.mtable select{padding:6px;font-size:15px}
+.copybox{display:flex;gap:10px;align-items:flex-start;background:#f3f5f8;border:1px solid #cdd6df;border-radius:12px;padding:12px}.copybox code{flex:1;white-space:pre-wrap;font-size:14px;line-height:1.45}
+.steps{margin:6px 0 12px 20px;line-height:1.7}
+.qlist>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #e8eef3}
+.award{margin:10px auto;max-width:480px}.award-pts{font-size:30px;font-weight:900;color:#c27a00}.award-up{font-size:24px;font-weight:900;color:#6e43c8;margin:6px 0}.award-badge{font-size:20px;margin:6px 0}.award-badge span{font-size:34px;vertical-align:middle}
+.dark .stars{background:#22405a}.dark .trophy{background:#1b364c;border-color:#3b576d}.dark .trophy.on{background:#4a4320}.dark .target,.dark .autocheck,.dark .copybox{background:#16354b;color:#f1f5ff}.dark .chip,.dark .tw{background:#24445e;color:#fff}
+@media(min-width:900px) and (orientation:landscape){.assessment{max-width:960px}.choicegrid{grid-template-columns:1fr 1fr}.scorebuttons{grid-template-columns:repeat(3,1fr)}}
+@media print{#praise,.stars,.ai{display:none!important}}
+</style></head><body><header class="top"><a href="#" id="home" class="brand"><span class="logo">🌈</span><span>Reading Quest PLUS<small>ADVENTURE ACADEMY</small></span></a><nav><button id="goMap" class="navbtn">🗺 Quest map</button><button id="goTrophies" class="navbtn">🏆 Trophies</button><button id="goVoice" class="navbtn">🔊 Voice</button><button id="goReport" class="navbtn">📋 Parent hub</button></nav></header><main id="app" aria-live="polite"></main><footer>Made for curious readers · Private, on-device observations · Not a diagnostic assessment</footer><input type="file" accept="application/json" id="importFile" hidden>
+<script>
+const WORLDS=[
+{id:'magic',name:'Rainbow Safari',emoji:'🦒',color:'#e9d9ff',desc:'Magical animals & surprises'},
+{id:'mystery',name:'Secret Detectives',emoji:'🔎',color:'#d7efff',desc:'Clues, puzzles & secrets'},
+{id:'space',name:'Galaxy Crew',emoji:'🚀',color:'#dddfff',desc:'Space & inventions'},
+{id:'silly',name:'Giggle Island',emoji:'👾',color:'#ffe2b8',desc:'Goofy monsters & jokes'},
+{id:'sports',name:'All-Star Arena',emoji:'⚽',color:'#cff4d9',desc:'Games, teams & challenges'},
+{id:'ocean',name:'Ocean Explorers',emoji:'🐙',color:'#c9f4f2',desc:'Sea creatures & treasure'},
+{id:'pets',name:'Paws and Pals',emoji:'🐶',color:'#ffe1e7',desc:'Pets & friendship'},
+{id:'dinosaurs',name:'Dino Discovery',emoji:'🦕',color:'#e8f1bc',desc:'Dinosaurs & nature'}];
+const DOMAINS=[
+['phonological','Sound Island','Phonological awareness','🎵','Rhymes and syllables'],
+['phonemic','Sound Lab','Phonemic awareness','🪄','Blend, change and separate sounds'],
+['alphabet','Letter Lagoon','Alphabet knowledge','🔤','Letter names and matching'],
+['phonics','Code Cavern','Letter–sound correspondence','🔑','Sounds and spelling patterns'],
+['words','Word Mountain','Real-word decoding','🏔️','Read unfamiliar words'],
+['nonwords','Alien Words','Pseudoword decoding','👽','Read made-up words'],
+['sight','Flash Forest','Word recognition','⚡','Recognize common words'],
+['ran','Speed Safari','Rapid naming','🎨','Name familiar symbols'],
+['memory','Echo Cave','Phonological memory','🐚','Repeat sounds and words'],
+['working','Memory Mission','Working memory','🧠','Hold and rearrange information'],
+['orthography','Spelling Detective','Orthographic processing','🔍','Recognize written patterns'],
+['spelling','Spell Workshop','Spelling and encoding','✏️','Write words from sound'],
+['fluency','Story Trail','Oral reading fluency','📖','Read a short passage aloud'],
+['reading','Story Quest','Reading comprehension','📚','Read an adventure and answer questions'],
+['listening','Listening Quest','Listening comprehension','🎧','Listen to a different adventure'],
+['morphology','Word Builders','Morphological awareness','🧩','Roots, prefixes and suffixes'],
+['language','Talking Tree','Vocabulary and oral language','🌳','Explain words and ideas'],
+['speed','Pattern Planet','Visual matching','🪐','Supplemental matching task'],
+['writing','Story Studio','Written expression and handwriting','🎨','Write and copy on paper'],
+['observations','Grown-up Notes','Parent observations','📝','Context, strengths and concerns']
+];
+const QUICK=['phonemic','phonics','words','nonwords','ran','spelling','fluency','reading','listening'];
+// Each story has its own four text-dependent questions. All are original, informal forms.
+const STORIES={
+magic:[
+['The Rainbow Giraffe','Mira the giraffe had bright rainbow spots. One day, she found a tiny cloud stuck in a tree. She stretched her long neck and lifted the cloud free. It began to rain colorful drops. The grass turned pink, and the rocks turned blue! Mira laughed when a zebra sneezed glitter. Then she led the cloud back to the sky.',['Where was the cloud stuck?','In a tree','Under a rock','In a cave'],['Why could Mira reach the cloud?','She had a long neck','She had wings','She climbed a ladder'],['What happened after the cloud was freed?','Colorful rain fell','The sun went away','A lion roared'],['What is the story mostly about?','Helping a cloud and causing a colorful surprise','A zebra learning to run','A storm that broke the trees']],
+['The Moonberry Mix-Up','Lulu the fox picked moonberries for a party. She put them in a basket beside her friend Pip. When she returned, the berries were gone. Pip pointed at purple tracks. They led to a baby dragon with a purple smile. Lulu asked the dragon to help pick more berries. Soon they had enough for everyone, even the hungry dragon.',['What was Lulu picking?','Moonberries','Flowers','Acorns'],['How did Lulu find the dragon?','She followed purple tracks','Pip flew to the moon','She heard thunder'],['Why did Lulu ask for help?','To replace the missing berries','To build a basket','To hide from Pip'],['What is the story mostly about?','Solving a problem together','Learning to fly','Finding a lost cloud']]],
+mystery:[
+['The Case of the Missing Cupcake','At lunch, Bea opened her box and found no cupcake. A line of crumbs led across the table. Her friend Max had clean hands, but the class pet had frosting on its nose. Bea looked under the table and saw a wrapper beside the rabbit cage. She told her teacher. Next time, she would keep her lunch box closed.',['What was missing?','A cupcake','A pencil','A shoe'],['What clue pointed to the rabbit?','Frosting on its nose','Max had clean hands','A loud bell'],['What did Bea do after finding the wrapper?','Told her teacher','Opened the cage','Went home'],['What might prevent this next time?','Keeping the lunch box closed','Putting crumbs on the floor','Leaving the cupcake out']],
+['The Library Clue','Sam found a shiny key on the library floor. A red tag on the key had a star. He checked the doors, but none had a star. Then he noticed a small wooden chest on the librarian’s desk. Its lock had a star above it. The librarian smiled and opened the chest. Inside were bookmarks for the whole class.',['What did Sam find?','A key','A bookmark','A coin'],['Which clue matched the chest?','A star','A blue stripe','A moon'],['Who opened the chest?','The librarian','Sam','The class pet'],['What did the chest hold?','Bookmarks','Candy','Money']]],
+space:[
+['The Robot with the Hiccups','Nova built a little robot named Zip. Each time Zip hiccuped, a spring popped out of its head. Nova checked the wires and found a loose plug. She snapped it into place. Zip stopped hiccuping and rolled across the room. Then it began to dance! Nova laughed and named its new move the spring-hop.',['What popped out of Zip?','A spring','A wheel','A light'],['What caused the problem?','A loose plug','A broken window','A missing battery'],['What did Nova do to fix it?','Snapped the plug into place','Built a new robot','Turned off the lights'],['Why did Nova laugh?','Zip started to dance','Zip fell asleep','Zip flew away']],
+['A Picnic on Mars','Jax and Mei packed a picnic for their trip to Mars. Inside their rover, they set out sandwiches. A bump sent Mei’s sandwich bouncing off the tray. Jax used a small net to catch it. They fastened the tray with straps and finished lunch. Outside, a red dust cloud rolled past the window like a giant blanket.',['Where did they eat?','Inside their rover','Under a tree','In a school'],['Why did the sandwich leave the tray?','The rover hit a bump','Mei threw it','A bird took it'],['What did Jax use?','A net','A spoon','A rope'],['Why did they use straps?','To keep the tray in place','To close the window','To make a tent']]],
+silly:[
+['The Monster Who Ate Socks','Bop was a monster who loved socks more than pizza. He put a striped sock in his lunch bag and took it to school. When the bell rang, Bop opened his bag. His sock was gone! A tiny monster popped out wearing it as a hat. Bop grinned and shared his pizza instead. The sock hat looked much better than a sock snack.',['What did Bop pack?','A striped sock','A blue shoe','A slice of cake'],['Where did the sock end up?','On a tiny monster’s head','In the trash','Under a chair'],['What did Bop share?','Pizza','His hat','A pencil'],['Why is the story funny?','A sock becomes a hat instead of food','The bell is loud','Bop goes to school']],
+['The Pancake Parade','Puff made a tall stack of pancakes. He sneezed, and the top pancake flew onto his dog’s back. The dog ran around the kitchen with it. Puff chased the dog while his sister laughed. At last, they caught the dog with a toy. They made a fresh pancake for breakfast and gave the dog a treat.',['What flew off the stack?','A pancake','A plate','A spoon'],['Why did it fly?','Puff sneezed','The dog jumped on the table','The oven broke'],['How did they catch the dog?','They used a toy','They rang a bell','They opened a door'],['What did they do at the end?','Made a new pancake and gave a treat','Went to a parade','Served the old pancake']]],
+sports:[
+['The Last Goal','Ari wanted to score a goal before the game ended. She kicked the ball, but it hit a post. Her teammate Kai was near the net. Ari passed the ball to Kai instead of trying again. Kai kicked it in just before the whistle. Ari cheered. She did not score the goal, but her pass helped the team win.',['What did Ari’s first kick hit?','A post','A player','The coach'],['Why did Ari pass the ball?','Kai was near the net','She wanted to leave','The ball was flat'],['Who scored?','Kai','Ari','The coach'],['What is the main idea?','Teamwork can help a team succeed','Never pass a ball','Only goals matter']],
+['The Wobbly Race','Ben and Tia entered a three-legged race. At first, Ben ran too fast and they fell down. Tia suggested that they count their steps together. They stood up and called out, “One, two, one, two!” Soon they were moving at the same pace. They finished after another pair, but both felt proud because they had learned to work together.',['What type of race was it?','Three-legged race','Bike race','Swimming race'],['Why did they fall?','Ben ran too fast','Tia lost a shoe','It started to rain'],['What helped them move together?','Counting their steps','Walking backward','Stopping at the start'],['Why were they proud?','They learned to work together','They won first place','They never fell']]],
+ocean:[
+['The Octopus’s Treasure','An octopus named Ollie found a shiny shell near a rock. He brought it home to his den. A crab named Cora came by and asked if he had seen her favorite shell. Ollie looked at the shell and saw a tiny crack that Cora described. He gave it back. Cora thanked him and showed him where to find more shells.',['What did Ollie find?','A shiny shell','A pearl','A fish'],['How did he know it was Cora’s?','It had the crack she described','It was blue','It could sing'],['What did Ollie do?','Returned the shell','Hid the shell','Broke the shell'],['How did Cora thank him?','Showed him where more shells were','Gave him a rock','Left without speaking']],
+['The Turtle Rescue','Nina saw a small turtle near the shore. A loop of old fishing line was caught around its flipper. Nina called a wildlife helper instead of pulling on the line. The helper gently freed the turtle. Nina watched it swim away. She and her dad picked up other bits of litter so fewer animals would get trapped.',['What was caught on the turtle?','Fishing line','Seaweed','A shell'],['Why did Nina call a helper?','To free the turtle safely','To take a photo','To catch fish'],['What happened after the turtle was freed?','It swam away','It climbed a tree','It stayed in a bucket'],['Why did they pick up litter?','To help keep other animals safe','To build a sand castle','To find treasure']]],
+pets:[
+['The Puppy’s Secret Job','Lena’s puppy, Bean, kept dragging slippers into his bed. Lena thought he wanted to chew them. One evening, she saw Bean place a slipper beside a lonely new kitten. The kitten curled up on it and fell asleep. Lena realized Bean was making a soft nest. She brought him an old blanket so he could help without taking her shoes.',['What did Bean drag into his bed?','Slippers','Toys','Socks'],['What was Bean really doing?','Making a soft nest','Hiding food','Trying to go outside'],['Who slept on the slipper?','The kitten','Lena','Bean'],['Why did Lena give him a blanket?','So he could help without taking shoes','So he could fetch it','So he could eat it']],
+['A Hamster on the Loose','Mo opened his hamster’s cage to fill the water bowl. Nibbles slipped out and ran behind a bookcase. Mo placed a small trail of seeds leading to a box. He waited quietly. Nibbles followed the seeds into the box, and Mo carried him safely back to the cage. He checked the latch before leaving the room.',['Why did Mo open the cage?','To fill the water bowl','To feed a dog','To clean the floor'],['Where did Nibbles hide?','Behind a bookcase','In the sink','Under a blanket'],['What brought Nibbles out?','A trail of seeds','A loud noise','A ball'],['Why did Mo check the latch?','To stop another escape','To make noise','To find more seeds']]],
+dinosaurs:[
+['The Tiny Dino Track','During a hike, Tessa found three marks in a patch of mud. Her brother said a huge dinosaur had walked there. Tessa noticed a bird nearby with three toes. She watched it hop into the mud and leave a matching print. They laughed at their mistake. Then they took a photo of the tracks to show their class.',['Where were the marks?','In mud','On a leaf','On a door'],['What made the matching print?','A bird','A dinosaur','A dog'],['How did Tessa solve the mystery?','She watched the bird hop','She dug a hole','She asked a teacher'],['Why did they take a photo?','To show their class','To scare the bird','To erase the tracks']],
+['The Fossil Puzzle','Max and his aunt visited a fossil site. Max found a flat stone with a pattern like a leaf. He wanted to take it home, but the sign said to leave fossils in place. His aunt helped him draw the pattern in a notebook. At the museum, they compared the drawing with pictures of ancient plants. Max decided a drawing was a great souvenir.',['What pattern was on the stone?','A leaf','A star','A footprint'],['Why did Max leave it there?','The sign said to leave fossils','It was too small','It was ugly'],['What did his aunt help him do?','Draw the pattern','Break the stone','Plant a seed'],['What did Max keep?','A drawing','The fossil','A leaf']]]
+};
+const LEVELWORDS=[
+'at it up in on am an is go me no so red bed cat map sun cup',
+'cat bed fish ship chat chop stop frog flag nest jump milk cake bike hope rain boat seed',
+'ship crab plant stamp float beach train night smile brave patch lunch shark bird turn porch rabbit sunset basket market replay helpful',
+'picnic magnet rocket garden thunder silver shelter window painter careless fearless misread rebuild daytime rainbow mountain blanket',
+'disagree hopeful careless discover important wonderful attention protect ocean surprise adventure musician invention impossible',
+'transportation misunderstanding extraordinary responsible prediction imagination invisible miscommunication independent uncomfortable'];
+const NONWORDS=[
+'mip teg fop lat vem zab nup kis wob duf',
+'shom chab thim flig drup stob plim grent blaf frap snup',
+'prash chote floam sveet brane shail groat dreem spirk clurn jorp fard glape nesh',
+'latmip fomen thabner zomlet flinter groven shabbit draspel bruston',
+'plavish croment shirmish glantor frabness trindle shorven drevlin',
+'floravish tremalish shanover glenation prastiver trandible vramitor'];
+const ERRORS=['Sound substitution','Sound omission','Sound addition','Sound order error','Letter reversal/order','Vowel pattern error','Digraph/blend error','Irregular word error','Morphology error','Guessing','Hesitation','Articulation/dialect','Other'];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const manual=(prompt,stim,answer,extra={})=>({type:'manual',prompt,stim,answer,...extra});
+const audio=(prompt,script,answer,extra={})=>manual(prompt,'🎧',answer,{script,...extra});
+const mc=(prompt,stim,answer,wrong,extra={})=>({type:'mc',prompt,stim,answer,options:shuffle([answer,...wrong]),...extra});
+const fromWords=(words,prompt)=>words.split(' ').map(w=>manual(prompt,w,w));
+const examples=(arr)=>arr.map(([p,s,a])=>audio(p,s,a));
+const observations=['Reading is slow or effortful','Guesses words instead of sounding them out','Struggles with unfamiliar words','Trouble hearing or separating sounds','Spelling varies or is difficult','Understands stories better when heard','Avoids reading or becomes frustrated','Difficulty naming familiar letters quickly','Previous reading intervention','Family history of reading difficulties','Speech or language concerns','Hearing/vision, attention or fatigue concerns'];
+function bank(id,grade){
+const w=LEVELWORDS[grade], n=NONWORDS[grade];let list=[];
+switch(id){
+case 'phonological':list=examples([['Say a word that rhymes','Tell me a word that rhymes with cat.','Any rhyme: hat, bat, mat'],['Count syllables','How many syllables are in banana?','3'],['Put the parts together','Say sun. Say flower. Put them together.','sunflower'],['Take away a part','Say cupcake without cup.','cake'],['Find the rhyme','Which rhymes with log: dog or bed?','dog'],['Count syllables','How many syllables in tiger?','2'],['Blend the parts','Put rain and bow together.','rainbow'],['Take away a part','Say rainbow without bow.','rain'],['Find same starting sound','Which starts like moon: milk or fish?','milk'],['Say a rhyme','Name a word that rhymes with light.','Any rhyme: night, kite, bright']]);break;
+case 'phonemic':list=examples([['First sound','What is the first sound in fish?','/f/'],['Last sound','What is the last sound in lamp?','/p/'],['Middle sound','What is the middle sound in cat?','short a'],['Blend sounds','Parent: say /m/ /ă/ /p/ separately. What word?','map'],['Separate sounds','Say each sound in ship.','/sh/ /i/ /p/'],['Remove a sound','Say smile without /s/.','mile'],['Change a sound','Change the first sound in map to /t/.','tap'],['Add a sound','Add /s/ to top.','stop'],['Count sounds','How many sounds are in frog?','4'],['Separate sounds','Say each sound in chat.','/ch/ /a/ /t/'],['Remove a sound','Say plane without /p/.','lane'],['Change a sound','Change the last sound in bed to /g/.','beg']]);break;
+case 'alphabet':list=shuffle('Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz'.split(' ')).flatMap(pair=>[manual('Name this letter.',pair[0],pair[0]),manual('Name this letter.',pair[1],pair[0])]);break;
+case 'phonics':list=('m s f t p b d g n k a e i o u sh ch th wh ck ai ee oa ay ar or er oi ou igh'.split(' ')).map(x=>manual('Say a sound this letter or letter team can make.',x,({m:'/m/',s:'/s/ or /z/',f:'/f/',t:'/t/',p:'/p/',b:'/b/',d:'/d/',g:'/g/ or /j/',n:'/n/',k:'/k/',a:'short a as in cat; long a as in cake',e:'short e as in bed; long e as in me',i:'short i as in sit; long i as in bike',o:'short o as in hot; long o as in go',u:'short u as in cup; long u as in use',sh:'/sh/',ch:'/ch/ as in chat (other common pronunciations accepted)',th:'/th/ as in thin or this',wh:'/w/ or /hw/',ck:'/k/',ai:'long a as in rain',ee:'long e as in tree',oa:'long o as in boat',ay:'long a as in play',ar:'as in car',or:'as in fork',er:'as in her',oi:'as in coin',ou:'as in out (other common pronunciations accepted)',igh:'long i as in night'})[x]||'Accept a common sound'));if(grade<2)list=list.slice(0,grade===0?15:21);break;
+case 'words':list=fromWords(w,'Read this word aloud.');break;
+case 'nonwords':list=fromWords(n,'Read this made-up word aloud.');break;
+case 'sight':list=fromWords('the said was does could would enough because people once two again their some come one have were want where what who from very any many friend thought right','Read the word aloud.');break;
+case 'ran':return [{type:'ran',prompt:'Name the letters from left to right, row by row.',symbols:['a','m','s','t','o'],answer:'Letter naming'},{type:'ran',prompt:'Name the numbers from left to right, row by row.',symbols:['2','4','6','7','9'],answer:'Number naming'},{type:'ran',prompt:'Name the objects from left to right, row by row.',symbols:['★','●','▲','■','♥'],answer:'star, circle, triangle, square, heart'}];
+case 'memory':list=examples([['Repeat the numbers','4, 7','4 7'],['Repeat the numbers','3, 8, 2','3 8 2'],['Repeat the numbers','5, 9, 1, 6','5 9 1 6'],['Repeat the numbers','7, 2, 9, 4, 1','7 2 9 4 1'],['Repeat the made-up word','maviko','maviko'],['Repeat the made-up word','tobila','tobila'],['Repeat the made-up word','franopel','franopel'],['Repeat the word list','dog, chair, apple','dog chair apple'],['Repeat the word list','cup, moon, leaf, sock','cup moon leaf sock']]);break;
+case 'working':list=examples([['Say the numbers backward','3, 8','8 3'],['Say the numbers backward','3, 8, 2','2 8 3'],['Say the numbers backward','6, 1, 9, 4','4 9 1 6'],['Say the numbers backward','5, 2, 7, 1, 3','3 1 7 2 5'],['Say the words backward','dog, sun','sun dog'],['Say the words backward','cat, leaf, shoe','shoe leaf cat'],['Listen, then do it','Touch your nose, then clap twice.','Nose, two claps'],['Listen, then do it','Clap once, touch your head, then tap the table.','Clap, head, table']]);break;
+case 'orthography':list=[['night','nite'],['said','sed'],['boat','boet'],['school','skool'],['friend','frend'],['bright','brite'],['rabbit','rabit'],['because','becaus'],['people','peeple'],['train','trane'],['cake','caik'],['jumped','jumpt']].map(([a,b])=>mc('Which spelling is correct?','',a,[b]));break;
+case 'spelling':list=w.split(' ').map(x=>({type:'spell',prompt:'Listen, then spell the word.',stim:'✏️',script:x,answer:x}));break;
+case 'morphology':list=[mc('Which part is the base word?','unhappy','happy',['un','happ']),mc('Which means “not kind”?','','unkind',['kindly','kindness']),mc('Which means more than one dog?','','dogs',['dogged','dog']),mc('Which word means “did it yesterday”?','','jumped',['jumping','jump']),mc('What does replay mean?','','play again',['stop playing','play outside']),mc('What is the base word?','helpful','help',['ful','he']),mc('Which word means without care?','','careless',['careful','caring']),mc('Combine sun and flower.','','sunflower',['flowered','sunny'])];break;
+case 'language':list=examples([['Explain the word','What does enormous mean?','Very big'],['Explain the word','What does tiny mean?','Very small'],['Say the opposite','What is the opposite of cold?','hot/warm'],['Say a similar word','What is another word for glad?','happy/pleased'],['Use a word in a sentence','Use the word curious in your own sentence.','Meaningful sentence'],['Describe','Explain how to make a sandwich.','Coherent sequence'],['Tell a story','Tell a short story about finding a lost animal.','Coherent story; record details independently']]);break;
+case 'speed':list=[['★','▲','●','★','■'],['◆','●','◆','▲','★'],['▲','■','●','◆','▲'],['♥','◆','★','♥','■'],['●','▲','●','★','■'],['■','◆','★','■','▲'],['☀','☀','★','◆','■'],['☂','★','▲','☂','●']].map(([a,b,c,d,e])=>mc('Find the matching symbol.',a,a,[...new Set([b,c,d,e].filter(x=>x!==a))].slice(0,3)));break;
+case 'writing':return [manual('Copy on paper.','The red fox ran fast.','Copy accurately; note letter formation, spacing and legibility.'),audio('Write the sentence you hear.','A little frog jumped into the pond.','A little frog jumped into the pond.'),manual('Write two or more sentences on paper.','Imagine you found a mysterious box.','Record ideas, organization, spelling, and handwriting separately.')];
+}
+return list;
+}
+
+</script>
+<script>
+/* Local, participation-based companion. No assessment responses are used in its dialogue. */
+const PETS={
+ giraffe:{label:'Rainbow giraffe',name:'Pip',sub:'A curious little rainbow explorer',sky:'#d9c5ff',ground:'#e6dcff'},
+ dragon:{label:'Baby dragon',name:'Ember',sub:'A friendly little spark of courage',sky:'#c0f2e4',ground:'#d3f8dc'},
+ fox:{label:'Adventure fox',name:'Mochi',sub:'A clever, cuddly forest friend',sky:'#ffe3ba',ground:'#ffeed2'}
+};
+const PET_STAGES=[
+ {at:0,name:'Tiny hatchling',icon:'🌱',reward:'A little friend is ready for your adventures.'},
+ {at:1,name:'Bright beginner',icon:'🧣',reward:'Your buddy unlocked a colorful scarf!'},
+ {at:4,name:'Curious explorer',icon:'🎒',reward:'Your buddy unlocked an adventure satchel!'},
+ {at:8,name:'Brave adventurer',icon:'⭐',reward:'Your buddy unlocked a golden explorer star!'},
+ {at:13,name:'Wonder wizard',icon:'✨',reward:'Your buddy unlocked a magical rainbow aura!'},
+ {at:19,name:'Reading champion',icon:'👑',reward:'Your buddy unlocked a golden crown!'}
+];
+const PET_MESSAGES=[
+ 'I love exploring with you!',
+ 'Every adventure is a chance to discover something new.',
+ 'We can take our time. I am right here!',
+ 'When you need a break, we can rest together.',
+ 'I am cheering for you, no matter what.',
+ 'You are my favorite adventure buddy!'
+];
+const PET_CHEERS=[
+ 'We did it! Thanks for exploring with me!',
+ 'High five! You finished another adventure!',
+ 'I love discovering new things with you!',
+ 'Hooray for trying something new!',
+ 'One more adventure together! Time for a little celebration!'
+];
+function petPrefs(data){
+ const p=data&&typeof data.pet==='object'&&data.pet?data.pet:{};
+ const species=Object.hasOwn(PETS,p.species)?p.species:'giraffe';
+ return {species,name:typeof p.name==='string'&&p.name.trim()?p.name.trim().slice(0,24):PETS[species].name,voice:p.voice!==false,motion:p.motion!==false};
+}
+function petProgress(sessions){
+ const completed=new Set((Array.isArray(sessions)?sessions:[]).filter(s=>s&&s.domain!=='observations'&&DOMAINS.some(d=>d[0]===s.domain)).map(s=>s.domain));
+ const count=completed.size,level=PET_STAGES.reduce((n,s,i)=>count>=s.at?i:n,0),current=PET_STAGES[level],next=PET_STAGES[level+1];
+ return {count,level,current,next,percent:next?Math.round((count-current.at)/(next.at-current.at)*100):100};
+}
+function petArt(species,level,extra=''){
+ const p=PETS[species]||PETS.giraffe,outline='#303852';
+ const scale=[.77,.84,.92,1,1.04,1.08][level]||.77;
+ const commonEyes='<g class="pet-eyes"><ellipse cx="103" cy="80" rx="8" ry="10" fill="#303852"/><ellipse cx="147" cy="80" rx="8" ry="10" fill="#303852"/><circle cx="106" cy="76" r="3" fill="white"/><circle cx="150" cy="76" r="3" fill="white"/></g>';
+ const mouth='<path class="pet-smile" d="M117 100 Q125 110 133 100" stroke="#303852" stroke-width="3.5" fill="none" stroke-linecap="round"/>';
+ let body;
+ if(species==='dragon')body=`
+ <g stroke="${outline}" stroke-width="4" stroke-linejoin="round">
+ <path class="pet-tail" d="M167 167Q211 174 206 133Q228 146 212 179Q199 200 166 193" fill="#48d6b2"/><path d="M199 141L209 126L220 149" fill="#f8b652"/>
+ <path class="pet-wing" d="M82 130Q44 104 39 65Q68 72 96 107L95 151Z" fill="#a79af4"/><path class="pet-wing" d="M166 130Q206 104 212 65Q182 72 156 107L158 151Z" fill="#a79af4"/>
+ <ellipse cx="125" cy="157" rx="50" ry="49" fill="#55dbb4"/><ellipse cx="125" cy="164" rx="29" ry="32" fill="#fff1b1" stroke-width="3"/>
+ <ellipse cx="91" cy="195" rx="22" ry="13" fill="#39bb9e"/><ellipse cx="159" cy="195" rx="22" ry="13" fill="#39bb9e"/>
+ <path d="M89 49L82 21Q99 25 109 44M143 43Q154 25 171 21L162 50" fill="#ffca68"/>
+ <path d="M123 39L134 17L146 44" fill="#f6a354"/>
+ <ellipse cx="125" cy="82" rx="64" ry="51" fill="#55dbb4"/>
+ <ellipse cx="125" cy="100" rx="34" ry="20" fill="#aef3d5" stroke="none"/>
+ <ellipse cx="91" cy="155" rx="14" ry="24" transform="rotate(20 91 155)" fill="#48d6b2"/>
+ <ellipse cx="159" cy="155" rx="14" ry="24" transform="rotate(-20 159 155)" fill="#48d6b2"/>
+ </g>${commonEyes}<circle cx="115" cy="94" r="2.7" fill="${outline}"/><circle cx="135" cy="94" r="2.7" fill="${outline}"/>${mouth}
+ <ellipse cx="84" cy="95" rx="9" ry="5" fill="#f6a7a9"/><ellipse cx="166" cy="95" rx="9" ry="5" fill="#f6a7a9"/>`;
+ else if(species==='fox')body=`
+ <g stroke="${outline}" stroke-width="4" stroke-linejoin="round">
+ <path class="pet-tail" d="M158 167Q195 184 208 139Q232 147 220 176Q204 215 158 195Z" fill="#f29b48"/><path d="M208 139Q232 147 220 176L197 166Z" fill="#fff1d5"/>
+ <ellipse cx="125" cy="158" rx="49" ry="48" fill="#f49e55"/>
+ <path d="M96 136Q125 171 154 136L150 184Q125 205 100 184Z" fill="#fff1d5" stroke="none"/>
+ <ellipse cx="91" cy="196" rx="21" ry="13" fill="#ba653d"/><ellipse cx="159" cy="196" rx="21" ry="13" fill="#ba653d"/>
+ <path d="M65 58L62 17Q96 22 111 52M139 52Q154 22 188 17L185 58" fill="#f49e55"/>
+ <path d="M72 30L78 53L94 47Z M178 30L172 53L156 47Z" fill="#ffc1b4" stroke="none"/>
+ <path d="M125 38Q179 38 188 78Q189 112 125 130Q61 112 62 78Q71 38 125 38Z" fill="#f49e55"/>
+ <path d="M64 88Q99 71 125 101Q151 71 186 88Q178 115 125 130Q72 115 64 88Z" fill="#fff1d5" stroke="none"/>
+ <ellipse cx="91" cy="157" rx="14" ry="24" transform="rotate(20 91 157)" fill="#f49e55"/><ellipse cx="159" cy="157" rx="14" ry="24" transform="rotate(-20 159 157)" fill="#f49e55"/>
+ </g>${commonEyes}<path d="M119 94Q125 89 131 94L125 101Z" fill="${outline}"/>${mouth}<ellipse cx="84" cy="98" rx="9" ry="5" fill="#ffb8b2"/><ellipse cx="166" cy="98" rx="9" ry="5" fill="#ffb8b2"/>`;
+ else body=`
+ <g stroke="${outline}" stroke-width="4" stroke-linejoin="round">
+ <path class="pet-tail" d="M168 167Q202 161 196 141" fill="none" stroke-linecap="round"/><path d="M193 139q-11-11 4-15q13 4 3 16z" fill="#b18bea"/>
+ <ellipse cx="125" cy="164" rx="47" ry="42" fill="#ffd574"/>
+ <path d="M104 165L108 103L142 103L146 165" fill="#ffd574"/>
+ <path d="M110 130l14-9 13 13-14 11z" fill="#78ddce" stroke-width="2"/>
+ <path d="M98 160l13 10-10 13-13-9z" fill="#f498b7" stroke-width="2"/><path d="M137 170l12-13 13 13-12 12z" fill="#b59afb" stroke-width="2"/>
+ <ellipse cx="91" cy="195" rx="20" ry="13" fill="#ffce6c"/><ellipse cx="159" cy="195" rx="20" ry="13" fill="#ffce6c"/>
+ <path d="M82 57Q46 28 56 62Q65 82 84 76M168 57Q204 28 194 62Q185 82 166 76" fill="#f7b6c5"/>
+ <path d="M101 44L96 18M149 44L154 18" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="96" cy="18" r="8" fill="#b18bea"/><circle cx="154" cy="18" r="8" fill="#f39ec3"/>
+ <ellipse cx="125" cy="82" rx="59" ry="46" fill="#ffdc86"/>
+ <path d="M86 63l14-12 15 8-10 13z" fill="#b59afb" stroke-width="2"/><path d="M145 54l13 6-4 12-16-7z" fill="#65cfbf" stroke-width="2"/>
+ <ellipse cx="125" cy="99" rx="34" ry="19" fill="#fff1c9" stroke="none"/>
+ <ellipse cx="91" cy="156" rx="12" ry="22" transform="rotate(20 91 156)" fill="#ffd574"/><ellipse cx="159" cy="156" rx="12" ry="22" transform="rotate(-20 159 156)" fill="#ffd574"/>
+ </g>${commonEyes}<circle cx="114" cy="94" r="2.4" fill="${outline}"/><circle cx="136" cy="94" r="2.4" fill="${outline}"/>${mouth}`;
+ const scarf=level>=1?'<path d="M96 122Q125 136 154 122L151 137Q125 148 99 136Z" fill="#ff668e" stroke="#303852" stroke-width="3"/><path d="M145 137L163 155L173 145L156 129" fill="#ff668e" stroke="#303852" stroke-width="3"/>':'';
+ const bag=level>=2?'<path d="M101 140L150 185" stroke="#8c64b9" stroke-width="6" stroke-linecap="round"/><rect x="139" y="171" width="32" height="28" rx="8" fill="#a78ae8" stroke="#303852" stroke-width="3"/><path d="M139 179H171" stroke="#303852" stroke-width="2"/><circle cx="156" cy="181" r="3" fill="#ffd967"/>':'';
+ const star=level>=3?'<path d="M125 143l5 9 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z" fill="#ffe36b" stroke="#735b31" stroke-width="2"/>':'';
+ const aura=level>=4?'<g opacity=".85" fill="none" stroke-width="7" stroke-linecap="round"><path d="M35 172Q125-27 215 172" stroke="#ff8cb6"/><path d="M45 174Q125-5 205 174" stroke="#ffcc6b"/><path d="M55 176Q125 17 195 176" stroke="#75e2c8"/></g>':'';
+ const crown=level>=5?'<path d="M91 43L87 13L108 27L125 7L143 27L163 13L159 43Z" fill="#ffd55a" stroke="#795632" stroke-width="3" stroke-linejoin="round"/><circle cx="125" cy="23" r="5" fill="#f58cae"/>':'';
+ return `<svg class="pet-art ${extra}" viewBox="0 0 250 230" role="img" aria-label="${p.label}, ${PET_STAGES[level]?.name||'Tiny hatchling'}"><ellipse cx="125" cy="207" rx="90" ry="15" fill="${p.ground}"/>${aura}<g class="pet-body"><g transform="translate(${125*(1-scale)} ${205*(1-scale)}) scale(${scale})">${body}${scarf}${bag}${star}${crown}</g></g></svg>`;
+}
+function petSparkles(){return '<div class="pet-sparkles" aria-hidden="true">'+Array.from({length:9},(_,i)=>'<span style="--i:'+i+';--x:'+(12+(i%5)*19)+'%;--y:'+(15+Math.floor(i/5)*55)+'%">'+['✦','★','✧'][i%3]+'</span>').join('')+'</div>'}
+function petSayText(text){
+ const prefs=petPrefs(state); if(!prefs.voice||!('speechSynthesis' in window))return;
+ // Use only fixed, non-personal dialogue; never read scoring or story content.
+ stopAudio();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.92;u.pitch=1.14;
+ const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.localService&&/^en-US/i.test(v.lang))||voices.find(v=>v.localService&&/^en/i.test(v.lang));if(voice)u.voice=voice;
+ speechSynthesis.speak(u);
+}
+function petCard(){
+ const prefs=petPrefs(state),p=PETsGood(prefs.species),g=petProgress(state.sessions);
+ return `<section class="pet-home panel ${prefs.motion?'':'pet-no-motion'}" id="petHome"><div class="pet-habitat" style="--pet-sky:${p.sky};--pet-ground:${p.ground}"><span class="pet-habitat-label">✦ MY ADVENTURE BUDDY</span><div class="pet-creature">${petArt(prefs.species,g.level)}${petSparkles()}</div><span class="pet-stage-chip">${g.current.icon} ${g.current.name}</span></div><div class="pet-info"><span class="badge">Your companion</span><h2 class="pet-name">${esc(prefs.name)}</h2><p class="pet-bubble" id="petSpeech">I love exploring with you!</p><div class="pet-progress-head"><strong>${g.count} / 19 child quests explored</strong><span>${g.next?'Next: '+g.next.icon+' '+g.next.name:'All growth stages unlocked!'}</span></div><div class="progress"><div style="width:${g.percent}%"></div></div><p class="muted pet-rule">Explore new quests together to help your buddy grow. No points for right answers, and no penalty for mistakes or breaks.</p><div class="actions">${btn('💬 Chat with buddy','petTalk','purple')}${btn('💗 High five','petPat','secondary')}${btn('🎨 Customize','petEdit','secondary')}</div></div></section>`;
+}
+function PETsGood(species){return PETS[species]||PETS.giraffe}
+function petMini(){
+ const p=petPrefs(state),g=petProgress(state.sessions);
+ return `<aside class="pet-mini ${p.motion?'':'pet-no-motion'}">${petArt(p.species,g.level)}<div><strong>${esc(p.name)}</strong><p id="petSpeech">We can take our time. I’m right here!</p>${btn('🔊 Buddy greeting','petGreeting','secondary')}</div></aside>`;
+}
+function renderPetEdit(){
+ const prefs=petPrefs(state),g=petProgress(state.sessions);
+ show(`<section class="panel pet-edit"><div class="section-head" style="margin:0 0 15px"><h1>🎨 Meet your buddy</h1></div><p>Choose a friend to grow with. Changing your companion never resets your adventures.</p><div class="pet-choices">${Object.entries(PETS).map(([id,p])=>`<button class="pet-choice ${id===prefs.species?'chosen':''}" data-pet-species="${id}" aria-pressed="${id===prefs.species}" style="--pet-sky:${p.sky}">${petArt(id,g.level)}<strong>${p.label}</strong><small>${p.sub}</small></button>`).join('')}</div><div class="formgrid" style="margin:19px 0"><div><label for="petName">Buddy’s name</label><input maxlength="24" id="petName" value="${esc(prefs.name)}" placeholder="Give your friend a name"></div></div><div class="pet-settings"><label><input id="petVoice" type="checkbox" ${prefs.voice?'checked':''}> Buddy voice and spoken celebrations</label><label><input id="petMotion" type="checkbox" ${prefs.motion?'checked':''}> Buddy animations and star celebrations</label></div><div class="actions" style="margin-top:16px">${btn('Save my buddy','petSave','primary')}${btn('Back to quest map','pause','secondary')}</div><p class="muted">Your buddy is quiet during reading, listening, and scored tasks. Voice depends on the speech options available on your device. Animations also respect reduced-motion accessibility settings.</p></section><section class="panel"><h2>How your buddy grows</h2><div class="pet-stages">${PET_STAGES.map((s,i)=>`<div class="pet-stage ${g.level>=i?'unlocked':''}"><span>${s.icon}</span><strong>${s.name}</strong><small>${s.at?''+s.at+' different child quests':'Your starting buddy'}</small><small>${g.level>=i?'Unlocked!':'Still to discover'}</small></div>`).join('')}</div></section>`);
+}
+let petCelebration=null,petTalkIndex=0;
+function renderPetCelebration(){
+ const p=petPrefs(state),g=petProgress(state.sessions),c=petCelebration||{grew:false,message:'We did it! Thanks for exploring with me!',next:false,newQuest:false};
+ const pet=PETsGood(p.species);
+ show(`<div class="assessment"><section class="panel pet-celebration center ${p.motion?'':'pet-no-motion'}"><span class="badge">${c.grew?'New growth stage unlocked!':'Adventure complete!'}</span><h1>${c.grew?esc(p.name)+' grew!':'A little celebration!'}</h1><div class="pet-habitat celebration-habitat" style="--pet-sky:${pet.sky};--pet-ground:${pet.ground}"><div class="pet-creature ${p.motion?'pet-celebrating':''}">${petArt(p.species,g.level)}${petSparkles()}</div><span class="pet-stage-chip">${g.current.icon} ${g.current.name}</span></div><p class="pet-bubble" id="petSpeech">${esc(c.message)}</p><p>${c.grew?g.current.reward:c.newQuest?'A new adventure helped your buddy grow!':'Your buddy enjoyed exploring with you again!'}</p><div class="pet-milestone"><strong>${g.count} of 19 child quests explored</strong><div class="progress"><div style="width:${g.percent}%"></div></div><small>${g.next?'Next growth stage: '+g.next.name+' at '+g.next.at+' quests':'All growth stages unlocked!'}</small></div><div class="actions" style="justify-content:center;margin-top:20px">${c.next&&state.queue.length?btn('On to the next quest','continueQueue','primary'):btn('Back to quest map','pause','primary')}${c.next&&state.queue.length?btn('Take a break','pause','secondary'):''}${btn('🔊 Hear buddy again','petRepeat','secondary')}</div></section></div>`);
+}
+function petSetMessage(message,animate=true){
+ const el=$('#petSpeech');if(el)el.textContent=message;
+ if(animate&&petPrefs(state).motion){const el=$('.pet-creature');if(el){el.classList.remove('pet-celebrating');void el.offsetWidth;el.classList.add('pet-celebrating')}}
+ petSayText(message);
+}
+function petChoose(species){
+ if(!Object.hasOwn(PETS,species))return;
+ const p=petPrefs(state),name=$('#petName')?.value.trim()||p.name;
+ state.pet={species,name:name===PETS[p.species].name?PETS[species].name:name,voice:$('#petVoice')?.checked??p.voice,motion:$('#petMotion')?.checked??p.motion};save();renderPetEdit();
+}
+function petSave(){
+ const p=petPrefs(state);state.pet={...p,name:($('#petName')?.value.trim()||PETS[p.species].name).slice(0,24),voice:$('#petVoice')?.checked??p.voice,motion:$('#petMotion')?.checked??p.motion};save();setView('map');
+}
+
+</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key='readingQuestPlus.v1';
+const defaults={name:'',grade:2,world:'magic',size:24,spacing:0,dark:false,focus:false,rate:0.9,logs:[],sessions:[],observations:{},active:null,queue:[],notes:'',pet:{species:'giraffe',name:'Pip',voice:true,motion:true}};
+let state;try{state={...defaults,...JSON.parse(localStorage.getItem(key)||localStorage.getItem('readingQuest.v1')||'{}')}}catch{state={...defaults}}
+let view='map', interval=null, itemStart=0, timerStart=0, timerElapsed=0, timerRunning=false, localReplays=0, selected='', storageOK=true;
+const domain=id=>DOMAINS.find(d=>d[0]===id);
+const world=()=>WORLDS.find(w=>w.id===state.world)||WORLDS[0];
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));storageOK=true}catch{storageOK=false}};
+const applySettings=()=>{document.body.classList.toggle('dark',!!state.dark);document.documentElement.style.setProperty('--readsize',state.size+'px');document.documentElement.style.setProperty('--spacing',state.spacing+'px')};
+function speak(text){if(!('speechSynthesis' in window)){alert('Audio is unavailable on this device. Ask the parent to read from the script.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=Number(state.rate);speechSynthesis.speak(u)}
+function stopAudio(){if('speechSynthesis' in window)speechSynthesis.cancel()}
+function cleanup(){clearInterval(interval);interval=null;stopAudio();timerRunning=false;timerStart=0;timerElapsed=0}
+function show(html){cleanup();app.innerHTML=html;window.scrollTo({top:0,behavior:'instant'});}
+function btn(label,action,cls=''){return '<button class="'+cls+'" data-action="'+action+'">'+label+'</button>'}
+function getSession(id){return state.sessions.filter(s=>s.domain===id).at(-1)}
+function setView(v){view=v; if(v==='map')renderMap();else if(v==='petEdit')renderPetEdit();else if(v==='petCelebrate')renderPetCelebration();else if(v==='report')renderReport();else if(v==='intro')renderIntro();else if(v==='task')renderTask();else if(v==='story')renderStory();else if(v==='end')renderEnd();else if(v==='observation')renderObs()}
+function renderMap(){
+const count=DOMAINS.filter(d=>getSession(d[0])).length,w=world();
+show(`<section class="hero"><div><span class="eyebrow">Your reading adventure starts here</span><h1>Every reader has<br>superpowers!</h1><p>Explore magical worlds, solve mysteries, meet silly creatures and discover how your brain works. You can take breaks whenever you want.</p><div class="actions">${state.active?btn('Resume my quest','resume','primary'):state.queue.length?btn('Continue planned quests','continueQueue','primary'):btn('Start mini adventure','quick','primary')}${btn('See all 20 quests','all','secondary')}</div></div><svg class="hero-art" viewBox="0 0 320 250" role="img" aria-label="A smiling rainbow giraffe surrounded by stars"><defs><linearGradient id="rain" x2="1" y2="1"><stop stop-color="#ff6eaa"/><stop offset=".4" stop-color="#f9d64e"/><stop offset=".7" stop-color="#73e0d2"/><stop offset="1" stop-color="#9a82ff"/></linearGradient></defs><circle cx="160" cy="126" r="112" fill="#ffffff18"/><path d="M37 191 Q160 -6 283 191" fill="none" stroke="#ff9cbf" stroke-width="14" stroke-linecap="round"/><path d="M49 192 Q160 17 271 192" fill="none" stroke="#ffc65b" stroke-width="12"/><path d="M59 192 Q160 41 261 192" fill="none" stroke="#83f0d1" stroke-width="12"/><path d="M139 225 L146 94 Q148 66 169 67 L197 69 L207 225" fill="#ffd572" stroke="#263a62" stroke-width="5"/><path d="M145 151l24 14-19 19M183 115l17 11-13 25M174 209l17-23 15 18" fill="url(#rain)" stroke="#a465b4" stroke-width="2"/><ellipse cx="169" cy="75" rx="52" ry="42" fill="#ffda82" stroke="#263a62" stroke-width="5"/><path d="M130 51Q94 31 100 61L121 78M203 48Q239 26 231 61L213 72" fill="#ffb6c4" stroke="#263a62" stroke-width="5"/><path d="M145 39L141 18M184 36L191 17" stroke="#263a62" stroke-width="8" stroke-linecap="round"/><circle cx="141" cy="18" r="8" fill="#b183f6"/><circle cx="191" cy="17" r="8" fill="#b183f6"/><ellipse cx="169" cy="91" rx="34" ry="20" fill="#fff1ce"/><circle cx="153" cy="65" r="7" fill="#263a62"/><circle cx="187" cy="65" r="7" fill="#263a62"/><circle cx="155" cy="63" r="2" fill="white"/><circle cx="189" cy="63" r="2" fill="white"/><path d="M159 91Q169 104 180 91" fill="none" stroke="#263a62" stroke-width="3" stroke-linecap="round"/><g fill="#fff5a3"><path d="M38 45l5 12 13 5-13 5-5 12-5-12-13-5 13-5z"/><path d="M274 33l5 12 13 5-13 5-5 12-5-12-13-5 13-5z"/><path d="M273 208l4 9 10 4-10 4-4 9-4-9-10-4 10-4z"/></g></svg></section>
+<div class="panel"><div class="section-head" style="margin:0 0 10px"><h2>🏅 Adventure progress</h2><span class="badge">${count} / 20 quests explored</span></div><div class="progress"><div style="width:${count/20*100}%"></div></div><p class="muted">Earn a stamp for participation, not for correct answers. Take your time.</p></div>
+${petCard()}
+<div class="section-head"><h2>Choose your story world</h2><span class="badge">You choose!</span></div><p class="muted">Pick a world that makes you curious. Each world has two different original stories for reading and listening.</p><div class="grid worlds">${WORLDS.map(x=>`<button data-world="${x.id}" class="world ${x.id===w.id?'active':''}" style="--world:${x.color}" aria-pressed="${x.id===w.id}"><span class="emoji">${x.emoji}</span><strong>${x.name}</strong><small>${x.desc}</small>${x.id===w.id?'<span class="check">✓</span>':''}</button>`).join('')}</div>
+<div class="section-head" id="quests"><h2>Quest map</h2><span class="badge">20 skill areas</span></div><div class="grid">${DOMAINS.map(d=>{let s=getSession(d[0]);return `<button data-quest="${d[0]}" class="quest ${s?'done':''}"><span class="emoji">${d[3]}</span><span><strong>${d[1]}</strong><small>${d[4]}</small><span class="status">${s?'✓ Explored':'Ready to explore'}</span></span></button>`}).join('')}</div>
+<div class="panel"><strong>For grown-ups</strong><p class="muted">This is an informal reading-skills observation tool. No diagnosis, population percentile or grade-level equivalence is calculated. The parent administers and scores oral tasks. Stories are designed around early-elementary reading, not professionally calibrated.</p>${btn('Open parent hub','report','secondary')}</div>`);
+}
+function abandonOK(){return !state.active||confirm('A quest is in progress. Replace it? Completed responses will stay in your history, but the unfinished quest will not count as complete.')}
+function start(id,queue=[]){
+if(!abandonOK())return;
+state.queue=queue; if(id==='observations'){state.active=null;save();setView('observation');return}
+let story=null,items;
+if(id==='reading'||id==='listening'){story=STORIES[state.world][id==='reading'?0:1];items=story.slice(2).map(([q,a,...wrong])=>mc(q,'',a,wrong,{story:story[0]}))}
+else if(id==='fluency'){items=[{type:'fluency',prompt:'Read this passage aloud.',stim:'',answer:'Count attempted and correct words',passage: 'A small dog sat beside a blue gate. A girl named Kim walked past the gate and heard a soft bark. She stopped to look. The dog had a red ball in its mouth. Kim tossed the ball across the yard. The dog ran after it and brought it back. Kim smiled as they played again and again.'}]}
+else {items=bank(id,state.grade);if(!['ran','writing'].includes(id))items=shuffle(items).slice(0,id==='phonemic'?10:8)}
+if(!items.length)return;
+state.active={id,sessionId:Date.now().toString(36)+Math.random().toString(36).slice(2,6),items,index:0,grade:state.grade,world:state.world,story,phase:'intro',started:new Date().toISOString(),interest:null,afterInterest:null,familiarity:null,context:'',storySeconds:null,storyReplays:0};
+save();setView('intro');
+}
+function resume(){const a=state.active;if(!a)return;setView(a.phase==='story'?'story':a.phase==='task'?'task':a.phase==='end'?'end':'intro')}
+function practiceFor(id){return {
+phonological:'Try saying a word that rhymes with sun. Example: fun.',phonemic:'Try saying the first sound in mouse. It is /m/.',alphabet:'Try naming the letter Z.',phonics:'Try saying the sound of the letter m, rather than its name.',words:'Try reading the word big aloud.',nonwords:'Try sounding out the made-up word teb. It does not need a meaning.',sight:'Try reading the word you.',ran:'First agree on the names of all five familiar symbols. Practice naming them left to right.',memory:'Try repeating 2, 5 in the same order.',working:'Try hearing 1, 4 and saying 4, 1.',orthography:'Try choosing between dog and dgo.',spelling:'Try listening to “box” and writing it on paper.',fluency:'Try reading “I can jump.” aloud.',reading:'Try reading “A dog ran.” Ask: What ran?',listening:'Say aloud “A bird sang.” Ask: What sang?',morphology:'Try finding the base word in “walking.” It is walk.',language:'Try telling what the word “round” means.',speed:'Try finding a circle among two squares.',writing:'Try copying the word “sun” onto paper.'}[id]||'Try the directions together.'}
+function renderIntro(){let a=state.active,d=domain(a.id),w=WORLDS.find(x=>x.id===a.world);
+show(`<div class="assessment"><div class="panel center"><div class="bigemoji">${d[3]}</div><span class="badge">New adventure</span><h1>${d[1]}</h1><p>${d[4]}. Do your best. You can stop or take a break anytime.</p>${a.story?`<p class="badge">${w.emoji} ${esc(a.story[0])}</p><div><label>How excited are you to explore this topic?</label><div class="interest" style="justify-content:center">${[1,2,3,4,5].map((n,i)=>`<button data-interest="${n}" aria-label="Interest ${n} of 5" class="${a.interest===n?'active':''}">${['😕','😐','🙂','😃','🤩'][i]}</button>`).join('')}</div><label style="margin-top:15px">How much do you already know about this topic?</label><select id="familiar"><option value="">Not recorded</option>${['A little','Some','A lot'].map(x=>`<option ${a.familiarity===x?'selected':''}>${x}</option>`).join('')}</select></div>`:''}${petMini()}<p class="muted">No scores will be shown during the adventure.</p><div class="actions" style="justify-content:center">${btn('I’m ready!','begin','primary')}${btn('Choose another quest','pause','secondary')}</div></div><div class="panel"><h3>Parent directions · ${d[2]}</h3><p>Use a quiet place. Let the child answer independently; do not teach, prompt or correct during scored items. Record assistance and uncertainty. Accept dialect and articulation differences when appropriate. Stop if frustrated.</p><details><summary>Unscored practice example</summary><p>${esc(practiceFor(a.id))}</p></details><label for="context" style="margin-top:14px">Session context (optional)</label><textarea id="context" placeholder="Energy, focus, devices, interruptions, support…">${esc(a.context)}</textarea></div></div>`)
+}
+function renderStory(){let a=state.active,story=a.story,listen=a.id==='listening';a.phase='story';save();
+show(`<div class="assessment"><div class="test-top"><span class="badge">${listen?'Listening adventure':'Reading adventure'}</span>${btn('Pause','pause','secondary')}</div><div class="testcard"><div class="story-head"><span style="font-size:42px">${WORLDS.find(w=>w.id===a.world).emoji}</span><h2>${esc(story[0])}</h2></div>${listen?`<div class="center"><div class="bigemoji">🎧</div><p class="prompt">Listen to the whole story.</p>${btn('▶ Play story','playStory','primary')}<details class="parent"><summary>Parent-only script (read aloud if needed)</summary><p class="passage">${esc(story[1])}</p></details></div>`:`<p class="passage ${state.focus?'focus':''}">${esc(story[1])}</p><p class="muted">Read the story by yourself. Take your time.</p>`}<div class="actions">${btn('Ready for questions','storyDone','primary')}${btn('Take a break','pause','secondary')}</div></div></div>`);
+itemStart=performance.now();localReplays=0;
+}
+function scoreData(status,response,error,extra={}){
+let a=state.active,q=a.items[a.index];
+state.logs.push({sessionId:a.sessionId,domain:a.id,grade:a.grade,world:a.world,item:a.index+1,prompt:q.prompt,stim:q.script||q.passage||q.stim||q.answer,expected:q.answer,response,status,error,seconds:Math.round((performance.now()-itemStart)/100)/10,replays:localReplays,story:q.story||null,date:new Date().toISOString(),...extra});a.index++;save();if(a.index>=a.items.length){a.phase='end';save();setView('end')}else setView('task');
+}
+function elapsed(){return timerElapsed+(timerRunning?(performance.now()-timerStart)/1000:0)}
+function timerLabel(){let sec=elapsed();return Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')}
+function renderTask(){let a=state.active,q=a.items[a.index],d=domain(a.id);if(!q){a.phase='end';save();setView('end');return}a.phase='task';save();selected='';localReplays=0;let time=q.type==='ran'||q.type==='fluency',audio=!!q.script;
+let stimulus='';
+if(q.type==='ran'){
+if(!q.grid){q.grid=shuffle(Array.from({length:30},(_,i)=>q.symbols[i%q.symbols.length]));save()}
+stimulus=`<div class="note">Parent: first verify that the child can name each symbol: ${esc(q.symbols.join(' · '))}. Start the timer when naming begins. Stop when finished. Count attempted items and errors.</div><div class="ran">${q.grid.map(x=>'<span>'+esc(x)+'</span>').join('')}</div>`;
+}else if(q.type==='fluency'){
+stimulus=`<p class="passage ${state.focus?'focus':''}">${esc(q.passage)}</p><p class="muted">Parent: time up to 60 seconds, or stop sooner if finished. Count the last word attempted, then errors; do not count insertions as attempted words.</p>`;
+}else if(q.stim)stimulus=`<div class="stimulus">${esc(q.stim)}</div>`;
+if(audio)stimulus+=`<div class="center">${btn('🔊 Play sound / word','playItem','purple')}<p class="muted">Parent may read the script instead. Use natural speech for sound tasks.</p></div>`;
+let body='';
+if(q.type==='mc'){
+body=`<div class="choicegrid">${q.options.map((o,i)=>`<button class="choice" data-choice="${i}">${esc(o)}</button>`).join('')}</div><div class="actions" style="margin-top:16px">${btn('Continue','submitChoice','primary')}${btn('Skip','skip','secondary')}${btn('Read question aloud','readQuestion','secondary')}</div><details class="parent"><summary>Parent options</summary><p class="muted">If you help choose an answer, mark it as prompted rather than independently correct.</p>${btn('Record as prompted','promptChoice','secondary')}</details>`;
+}else if(q.type==='spell'){
+body=`<label for="spelling">Type what you hear, or write it on paper and let your parent score it.</label><input id="spelling" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type your spelling"><div class="actions" style="margin-top:12px">${btn('Continue','submitSpell','primary')}${btn('Skip','skip','secondary')}</div>`;
+}
+if(time){
+let total=q.type==='ran'?30:q.passage.split(/\s+/).length;
+body+=`<div class="timer" id="clock">0:00</div><div class="actions" style="justify-content:center">${btn('Start timer','timerStart','primary')}${btn('Stop timer','timerStop','secondary')}${btn('Reset','timerReset','secondary')}</div><details class="parent" open><summary>Parent timing and score</summary><div class="formgrid" style="margin:12px 0"><div><label>Attempted (0–${total})</label><input id="attempted" type="number" min="0" max="${total}" value="${total}"></div><div><label>Errors</label><input id="errors" type="number" min="0" max="${total}" value="0"></div><div><label>Seconds (manual override)</label><input id="seconds" type="number" min="0.1" step="0.1" placeholder="Use timer"></div></div><label>Notes</label><input id="response" placeholder="Omissions, self-corrections, pauses…"><div class="actions" style="margin-top:10px">${btn('Save timing result','submitTimed','primary')}${btn('Skip','skip','secondary')}</div></details>`;
+}else if(q.type!=='mc'){
+body+=`<details class="parent" ${''}><summary>🔒 Parent scoring · turn the screen away before opening</summary>${audio?`<p><strong>Read aloud:</strong> ${esc(q.script)} ${btn('Count parent reading','parentRead','secondary')}</p>`:''}<p><strong>Expected:</strong> ${esc(q.answer)}</p><label>Actual response or notes</label><input id="response" autocomplete="off" placeholder="Optional exact response"><label for="error" style="margin-top:8px">Observed error</label><select id="error"><option value="">None / not classified</option>${ERRORS.map(e=>'<option>'+esc(e)+'</option>').join('')}</select><div class="scorebuttons">${btn('Independent correct','score:correct','green')}${btn('Incorrect','score:incorrect','danger')}${btn('Self-corrected','score:self-corrected')}${btn('Needed prompting','score:prompted')}${btn('Uncertain / not scorable','score:uncertain')}${btn('Skip','skip','secondary')}</div></details>`;
+}
+show(`<div class="assessment"><div class="test-top"><h2>${d[3]} ${d[1]}</h2>${btn('Pause','pause','secondary')}</div><div class="progress"><div style="width:${a.index/a.items.length*100}%"></div></div><p class="muted">Activity ${a.index+1} of ${a.items.length} · No rush, do your best!</p><div class="testcard"><p class="prompt">${esc(q.prompt)}</p>${stimulus}${body}</div>${a.story&&a.id==='reading'?'<details class="panel" id="lookback"><summary>Look back at the story (optional)</summary><p class="passage">'+esc(a.story[1])+'</p></details>':''}</div>`);itemStart=performance.now();if($('#lookback'))$('#lookback').addEventListener('toggle',e=>{if(e.target.open)localReplays++});if(time)interval=setInterval(()=>{if($('#clock'))$('#clock').textContent=timerLabel()},100);
+}
+function renderEnd(){let a=state.active,d=domain(a.id);a.phase='end';save();show(`<div class="assessment"><div class="panel center"><div class="bigemoji">🏅</div><span class="badge">Adventure stamp earned!</span><h1>You explored ${d[1]}!</h1><p>Showing up and trying is what matters. You can take a break or choose another adventure.</p>${a.story?`<label>How much did you enjoy that story?</label><div class="interest" style="justify-content:center">${[1,2,3,4,5].map((n,i)=>`<button data-after="${n}" aria-label="Enjoyment ${n} of 5" class="${a.afterInterest===n?'active':''}">${['😕','😐','🙂','😃','🤩'][i]}</button>`).join('')}</div>`:''}<div class="actions" style="justify-content:center;margin-top:20px">${btn('Save adventure & return','finish','primary')}${state.queue.length?btn('Save & next quest','finishNext','purple'):''}</div></div></div>`)}
+function finish(next){let a=state.active;if(!a)return;let before=petProgress(state.sessions);
+state.sessions.push({id:a.sessionId,domain:a.id,grade:a.grade,world:a.world,title:a.story?.[0]||'',interest:a.interest,afterInterest:a.afterInterest,familiarity:a.familiarity,context:a.context,storySeconds:a.storySeconds,storyReplays:a.storyReplays,completed:new Date().toISOString()});state.active=null;save();
+let after=petProgress(state.sessions);
+petCelebration={grew:after.level>before.level,newQuest:after.count>before.count,next:next,message:after.level>before.level?'Wow! We unlocked a new growth stage together!':PET_CHEERS[state.sessions.length%PET_CHEERS.length]};
+setView('petCelebrate');petSayText(petCelebration.message)}
+
+function renderObs(){show(`<div class="panel"><h1>📝 Parent observations</h1><p class="muted">Check only things you have noticed. This checklist does not calculate a risk score.</p>${observations.map((o,i)=>`<label style="padding:10px 0;border-bottom:1px solid var(--line);font-weight:500"><input type="checkbox" data-obs="${i}" ${state.observations[i]?'checked':''}> ${esc(o)}</label>`).join('')}<label style="margin-top:14px">History / notes</label><textarea id="obsNotes">${esc(state.notes)}</textarea><div class="actions">${btn('Save observations','saveObs','primary')}${btn('Parent hub','report','secondary')}</div></div>`)}
+function stats(id){let session=getSession(id),rows=session?state.logs.filter(l=>l.sessionId===session.id):[];let scored=rows.filter(l=>['correct','incorrect','self-corrected'].includes(l.status)),correct=scored.filter(l=>l.status==='correct'||l.status==='self-corrected').length;let timed=rows.filter(l=>l.status==='timed');return {session,rows,scored,correct,timed,pct:scored.length?Math.round(correct/scored.length*100):null}}
+function renderReport(){let total=state.sessions.length,complete=DOMAINS.filter(d=>getSession(d[0])).length;
+show(`<section class="panel no-print"><div class="section-head" style="margin:0"><h1>📋 Parent hub</h1><span class="badge">Local data only</span></div><p class="note">Informal observations only: no standardized, norm-referenced scores, diagnostic probability or severity label. Share specific concerns with a school reading specialist or licensed evaluator. ${storageOK?'':'Browser storage is unavailable; export the data before leaving.'}</p><div class="formgrid"><div><label for="name">Child nickname (optional)</label><input id="name" value="${esc(state.name)}" placeholder="Nickname"></div><div><label for="grade">Word task starting level</label><select id="grade">${['Foundational / K','Grade 1-style','Grade 2-style','Grade 3-style','Grade 4-style','Grade 5-style'].map((g,i)=>`<option value="${i}" ${state.grade===i?'selected':''}>${g}</option>`).join('')}</select></div><div><label for="size">Passage font size</label><select id="size">${[20,24,28,32,36].map(i=>`<option ${state.size===i?'selected':''} value="${i}">${i}px</option>`).join('')}</select></div><div><label for="spacing">Letter spacing</label><select id="spacing">${[0,1,2,3].map(i=>`<option ${state.spacing===i?'selected':''} value="${i}">${i}px</option>`).join('')}</select></div><div><label for="rate">Audio speed</label><select id="rate">${[0.7,0.8,0.9,1,1.1].map(i=>`<option ${state.rate===i?'selected':''} value="${i}">${i}×</option>`).join('')}</select></div></div><div class="actions" style="margin:14px 0"><label><input id="dark" type="checkbox" ${state.dark?'checked':''}> Dark theme</label><label><input id="focus" type="checkbox" ${state.focus?'checked':''}> Narrow reading column</label></div><div class="actions">${btn('Quick screening sequence','quick','primary')}${btn('Full assessment sequence','full','purple')}${btn('Parent observations','observations','secondary')}${btn('Save settings','settings','secondary')}${btn('Buddy voice & animation settings','petEdit','secondary')}</div><p class="muted">Grade labels are informal starting difficulty for decoding/spelling tasks only. Stories and remaining tasks use the included early-elementary forms. Repeated forms may become familiar.</p></section>
+<section class="panel"><h1>Reading skills observation report</h1><p>Student: ${esc(state.name||'Not specified')} · Date: ${esc(new Date().toLocaleDateString())}</p><div class="metrics"><div class="metric"><span class="muted">Quests explored</span><strong>${complete}/20</strong></div><div class="metric"><span class="muted">Saved activities</span><strong>${total}</strong></div><div class="metric"><span class="muted">Responses logged</span><strong>${state.logs.length}</strong></div></div><p class="note">Latest completed activity in each area. Accuracy excludes skipped, prompted and uncertain items; self-corrections count as correct and are noted in the log. Different tasks have different difficulty. Raw percentages are not comparable to norms.</p>
+${DOMAINS.map(d=>{let s=stats(d[0]);return `<div class="resultrow"><span><strong>${d[2]}</strong><br><small class="muted">${s.session?esc(s.session.title||d[1]):'Not yet completed'}</small></span><div class="progress"><div style="width:${s.pct??0}%"></div></div><span>${s.pct!==null?s.correct+'/'+s.scored.length+' ('+s.pct+'%)':s.timed.length?s.timed.length+' timed':d[0]==='observations'&&getSession('observations')?'Recorded':'—'}</span></div>`}).join('')}</section>
+<section class="panel"><h2>Story engagement & comprehension</h2><p class="muted">Track topic interest, background knowledge, and access mode. Reading and listening stories differ, so treat differences as discussion points, not diagnostic evidence.</p>${state.sessions.filter(s=>s.title).length?`<div class="log"><table><thead><tr><th>Story / mode</th><th>Raw answers</th><th>Interest before / after</th><th>Familiarity</th></tr></thead><tbody>${state.sessions.filter(s=>s.title).map(s=>{let rows=state.logs.filter(l=>l.sessionId===s.id),sc=rows.filter(l=>l.status==='correct'||l.status==='incorrect');return `<tr><td>${esc(s.title)}<br>${s.domain}</td><td>${sc.filter(l=>l.status==='correct').length}/${sc.length}</td><td>${s.interest??'—'} / ${s.afterInterest??'—'} (of 5)</td><td>${esc(s.familiarity||'Not recorded')}</td></tr>`}).join('')}</tbody></table></div>`:'<p>No story sessions completed yet.</p>'}</section>
+<section class="panel"><h2>Timed tasks and observed errors</h2>${state.logs.filter(l=>l.status==='timed').map(l=>`<p><strong>${esc(domain(l.domain)?.[2])}</strong>: ${l.correctWords}/${l.attempted} correct, ${l.timedSeconds}s, ${(l.correctWords*60/l.timedSeconds).toFixed(1)} correct/min · ${esc(l.response)}</p>`).join('')||'<p>No timed observations yet.</p>'}${ERRORS.map(e=>{let count=state.logs.filter(l=>l.error===e).length;return count?'<p>'+esc(e)+': '+count+'</p>':''}).join('')}<p class="muted">Look for repeated patterns across sound skills, word reading, invented-word reading and spelling. Reading fluency, naming and comprehension can also be affected by attention, language or unfamiliar topics.</p></section>
+<section class="panel"><h2>Context and parent notes</h2>${observations.filter((o,i)=>state.observations[i]).map(o=>'<p>• '+esc(o)+'</p>').join('')||'<p>No checklist observations recorded.</p>'}<p>${esc(state.notes)}</p>${state.sessions.filter(s=>s.context).map(s=>'<p><strong>'+esc(domain(s.domain)?.[2])+':</strong> '+esc(s.context)+'</p>').join('')}</section>
+<section class="panel"><h2>Session history</h2><div class="log"><table><thead><tr><th>Date</th><th>Skill / story</th><th>Independent results</th><th>Difficulty / conditions</th></tr></thead><tbody>${state.sessions.map(s=>{let rows=state.logs.filter(l=>l.sessionId===s.id),sc=rows.filter(l=>['correct','incorrect','self-corrected'].includes(l.status));return `<tr><td>${esc(new Date(s.completed).toLocaleDateString())}</td><td>${esc(domain(s.domain)?.[2])}<br>${esc(s.title)}</td><td>${sc.length?sc.filter(l=>l.status!=='incorrect').length+'/'+sc.length:rows.length?'Timed or unscored':'Notes'}</td><td>${s.grade===undefined?'—':s.grade===0?'K-style':'Grade '+s.grade+'-style'}<br>${esc(s.context)}</td></tr>`}).join('')}</tbody></table></div></section>
+<section class="panel"><h2>Item-level record</h2><div class="log"><table><thead><tr><th>Skill / item</th><th>Expected</th><th>Response</th><th>Score</th><th>Time / repeats</th></tr></thead><tbody>${state.logs.map(l=>`<tr><td>${esc(domain(l.domain)?.[2])}<br>${esc(l.prompt)}<br>${esc(l.stim)}</td><td>${esc(l.expected)}</td><td>${esc(l.response)}<br>${esc(l.error)}</td><td>${esc(l.status)}</td><td>${l.seconds}s / ${l.replays}</td></tr>`).join('')}</tbody></table></div></section>
+<section class="panel no-print"><h2>Reports and privacy</h2><div class="actions">${btn('Print / save PDF','print','primary')}${btn('Download backup JSON','export','secondary')}${btn('Download responses CSV','csv','secondary')}${btn('Import backup','import','secondary')}${btn('Erase local data','erase','danger')}</div><p class="muted">Information stays in this browser; no external services receive responses from this app. Browser speech synthesis depends on the device and voice. Backups contain sensitive educational information; store them privately.</p><p class="muted">Assessment design references: <a href="https://pa.dyslexiaida.org/about-dyslexia/fact-sheets/dyslexia-assessment/">IDA assessment overview</a>, <a href="https://dyslexiaida.org/wp-content/uploads/2023/10/IDA-Assessment-Guidelines_For-Web.pdf">IDA assessment guidelines</a>. Items are original and unvalidated.</p></section>`);
+}
+function settings(){if($('#name')){state.name=$('#name').value;state.grade=Number($('#grade').value);state.size=Number($('#size').value);state.spacing=Number($('#spacing').value);state.rate=Number($('#rate').value);state.dark=$('#dark').checked;state.focus=$('#focus').checked;save();applySettings()}}
+function download(data,name,type){let a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function csv(){const cols=['date','sessionId','domain','grade','world','item','prompt','stim','expected','response','status','error','seconds','replays','attempted','errors','correctWords','timedSeconds'];const cell=x=>{let s=String(x??'');if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};download([cols.join(','),...state.logs.map(l=>cols.map(k=>cell(l[k])).join(','))].join('\r\n'),'reading-quest-responses.csv','text/csv')}
+function recordContext(){if(state.active&&$('#context'))state.active.context=$('#context').value;if(state.active&&$('#familiar'))state.active.familiarity=$('#familiar').value;save()}
+function action(a){
+let s=state.active,q=s?.items[s.index];
+switch(a){
+case 'petEdit':settings();recordContext();setView('petEdit');break;
+case 'petSave':petSave();break;
+case 'petTalk':petSetMessage(PET_MESSAGES[petTalkIndex++%PET_MESSAGES.length]);break;
+case 'petPat':petSetMessage('High five! We make a wonderful team!');break;
+case 'petGreeting':petSetMessage('We can take our time. I am right here!',false);break;
+case 'petRepeat':petSetMessage(petCelebration?.message||PET_CHEERS[0]);break;
+case 'report':recordContext();setView('report');break;case 'pause':recordContext();save();setView('map');break;
+case 'resume':resume();break;case 'continueQueue':if(state.queue.length)start(state.queue[0],state.queue.slice(1));break;case 'all':$('#quests')?.scrollIntoView({behavior:'smooth'});break;
+case 'quick':settings();start(QUICK[0],QUICK.slice(1));break;
+case 'full':settings();start(DOMAINS[0][0],DOMAINS.slice(1).map(d=>d[0]));break;
+case 'observations':setView('observation');break;
+case 'begin':recordContext();if(s.story){s.phase='story';setView('story')}else setView('task');break;
+case 'playStory':localReplays++;s.storyReplays++;save();speak(s.story[1]);break;
+case 'storyDone':if(s.id==='listening'&&!s.storyReplays&&!confirm('Did the parent read the entire story aloud?'))return;s.storySeconds=Math.round((performance.now()-itemStart)/100)/10;if(s.id==='listening'&&!s.storyReplays)s.storyReplays=1;save();setView('task');break;
+case 'playItem':if(!q)return;if(s.id==='phonemic'&&q.script.includes('Parent:')){alert('For accurate individual sounds, ask the parent to say the script rather than using synthetic speech.');return}localReplays++;speak(q.script);break;
+case 'parentRead':localReplays++;break;case 'readQuestion':localReplays++;speak(q.prompt+' '+q.options.join('. '));break;case 'lookback':localReplays++;break;
+case 'submitChoice':if(selected===''){alert('Choose an answer, or select Skip.');return}scoreData(selected===q.answer?'correct':'incorrect',selected,'');break;
+case 'promptChoice':scoreData('prompted',selected,'');break;
+case 'submitSpell':{let r=$('#spelling').value.trim();if(!r){alert('Type an answer or ask your parent to score it.');return}scoreData(r.toLowerCase()===q.answer.toLowerCase()?'correct':'incorrect',r,'');break}
+case 'skip':scoreData('skipped','','');break;
+case 'timerStart':if(!timerRunning){timerStart=performance.now();timerRunning=true}break;
+case 'timerStop':if(timerRunning){timerElapsed=elapsed();timerRunning=false}break;
+case 'timerReset':timerElapsed=0;timerRunning=false;break;
+case 'submitTimed':{let at=Number($('#attempted').value),er=Number($('#errors').value),sec=Number($('#seconds').value)||elapsed(),max=q.type==='ran'?30:q.passage.split(/\s+/).length;if(!Number.isInteger(at)||!Number.isInteger(er)||at<0||at>max||er<0||er>at||sec<=0){alert('Enter valid attempted items, errors and a positive time.');return}scoreData('timed',$('#response').value,'',{attempted:at,errors:er,correctWords:at-er,timedSeconds:Math.round(sec*10)/10});break}
+case 'finish':finish(false);break;case 'finishNext':finish(true);break;
+case 'saveObs':state.notes=$('#obsNotes').value;state.sessions.push({id:'obs-'+Date.now(),domain:'observations',completed:new Date().toISOString()});save();setView('report');break;
+case 'settings':settings();renderReport();break;
+case 'print':settings();window.print();break;
+case 'export':settings();download(JSON.stringify(state,null,2),'reading-quest-backup.json','application/json');break;
+case 'csv':csv();break;case 'import':$('#importFile').click();break;
+case 'erase':if(confirm('Permanently erase all local profiles, responses and settings? Export a backup first if needed.')){state=JSON.parse(JSON.stringify(defaults));save();applySettings();renderReport()}break;
+default:if(a.startsWith('score:'))scoreData(a.slice(6),$('#response')?.value||$('#spelling')?.value||'', $('#error')?.value||'');
+}}
+app.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let data=b.dataset;if(data.petSpecies){petChoose(data.petSpecies)}else if(data.world){state.world=data.world;save();renderMap()}else if(data.quest)start(data.quest);else if(data.interest){recordContext();state.active.interest=Number(data.interest);save();renderIntro()}else if(data.after){state.active.afterInterest=Number(data.after);save();renderEnd()}else if(data.choice!==undefined){selected=state.active.items[state.active.index].options[Number(data.choice)];app.querySelectorAll('.choice').forEach(x=>{x.classList.toggle('selected',x===b);x.setAttribute('aria-pressed',String(x===b))})}else if(data.action)action(data.action)});
+app.addEventListener('change',e=>{if(e.target.dataset.obs!==undefined){state.observations[e.target.dataset.obs]=e.target.checked;save()}else if(view==='report'&&['name','grade','size','spacing','rate','dark','focus'].includes(e.target.id)){settings()}});
+$('#goMap').onclick=()=>{recordContext();setView('map')};$('#goReport').onclick=()=>{recordContext();setView('report')};$('#home').onclick=e=>{e.preventDefault();recordContext();setView('map')};
+$('#importFile').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;let r=JSON.parse(await f.text());if(!Array.isArray(r.logs)||!Array.isArray(r.sessions)||!Number.isInteger(r.grade)||r.grade<0||r.grade>5||!WORLDS.some(w=>w.id===r.world))throw Error('Not a valid Reading Quest backup');if(!confirm('Replace all local data with this backup?'))return;state={...defaults,...r,active:null};save();applySettings();renderReport()}catch(err){alert('Could not import: '+err.message)}finally{e.target.value=''}};
+state.pet=petPrefs(state);applySettings();renderMap();
+// Standalone export: no separate service worker is required.
+
+</script>
+<script>
+/* ===================== Reading Quest PLUS add-on ===================== */
+'use strict';
+const PLUS_VERSION='2.0';
+Object.assign(defaults,{xp:0,badges:{},days:[],answered:0,parentOpen:true,praiseVoice:true,voice:{uri:'',pitch:1.05,volume:1,auto:true}});
+for(const k of ['xp','badges','days','answered','parentOpen','praiseVoice','voice'])if(state[k]===undefined)state[k]=JSON.parse(JSON.stringify(defaults[k]));
+const PX={behaviors:new Set(),miscues:{},lastWord:null,mode:'error',shownAt:null,lastAward:null};
+
+/* ---------- 1. VOICE ENGINE: best available browser voice ---------- */
+const VOICE={list:[],ready:false};
+const NOVELTY=/\b(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|deranged|hysterical|fred|junior|ralph|kathy|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley)\b/i;
+function voiceScore(v){const n=(v.name+' '+v.voiceURI);let s=0;
+ if(/^en[-_]US/i.test(v.lang))s+=40;else if(/^en[-_](GB|AU|CA|IE|NZ)/i.test(v.lang))s+=28;else if(/^en/i.test(v.lang))s+=18;else s-=300;
+ if(/natural/i.test(n))s+=60;if(/neural/i.test(n))s+=45;if(/online/i.test(n))s+=30;if(/premium/i.test(n))s+=55;if(/enhanced/i.test(n))s+=45;if(/siri/i.test(n))s+=35;
+ if(/google us english/i.test(n))s+=38;else if(/google/i.test(n))s+=22;
+ if(/\b(ava|samantha|allison|susan|zoe|evan|nathan|joelle|noelle|aria|jenny|michelle|ana|emma|libby|sonia|serena|nicky|tom|alex)\b/i.test(n))s+=15;
+ if(NOVELTY.test(v.name))s-=150;if(/compact/i.test(n))s-=20;if(/espeak|festival/i.test(n))s-=60;return s}
+function loadVoices(){if(!('speechSynthesis' in window))return;const vs=speechSynthesis.getVoices();if(vs.length){VOICE.list=[...vs].sort((a,b)=>voiceScore(b)-voiceScore(a));VOICE.ready=true;if(view==='voice')renderVoice()}}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.addEventListener?.('voiceschanged',loadVoices);[300,1000,2500].forEach(t=>setTimeout(loadVoices,t))}
+function pickVoice(){if(!VOICE.list.length)loadVoices();const v=state.voice||{};return (v.uri&&VOICE.list.find(x=>x.voiceURI===v.uri))||VOICE.list.find(x=>voiceScore(x)>0)||null}
+function chunkText(t){t=String(t).replace(/\s+/g,' ').trim();const parts=t.match(/[^.!?]+[.!?]*["”’)]*\s*/g)||[t];const out=[];for(let p of parts){p=p.trim();while(p.length>200){let cut=p.lastIndexOf(',',200);if(cut<60)cut=p.lastIndexOf(' ',200);out.push(p.slice(0,cut+1));p=p.slice(cut+1).trim()}if(p)out.push(p)}return out}
+function sayText(text,opt={}){if(!('speechSynthesis' in window)){alert('Audio is unavailable on this device. Please read the script aloud.');return}
+ speechSynthesis.cancel();const v=pickVoice(),chunks=chunkText(text);
+ chunks.forEach((c,i)=>{const u=new SpeechSynthesisUtterance(c);if(v){u.voice=v;u.lang=v.lang}else u.lang='en-US';
+  u.rate=Math.min(2,Math.max(.4,(opt.rate??Number(state.rate))||.9));u.pitch=opt.pitch??(state.voice?.pitch||1);u.volume=state.voice?.volume??1;
+  if(i===chunks.length-1&&opt.onend)u.onend=opt.onend;speechSynthesis.speak(u)})}
+speak=function(text){sayText(text)};
+petSayText=function(text){const prefs=petPrefs(state);if(!prefs.voice||!('speechSynthesis' in window))return;sayText(text,{pitch:Math.min(2,(state.voice?.pitch||1)+.15),rate:Math.max(.7,Number(state.rate)||.9)})};
+function renderVoice(){const v=state.voice,cur=pickVoice(),list=VOICE.list.filter(x=>/^en/i.test(x.lang)),top=list.slice(0,3).map(x=>x.voiceURI);
+ show(`<section class="panel"><div class="section-head" style="margin:0 0 10px"><h1>🔊 Voice studio</h1><span class="badge">Free · on this device</span></div>
+ <p class="muted">Pick the clearest voice. ⭐ = best voices found on this device. Tap <b>Preview</b> to hear each one.</p>
+ ${list.length?`<label for="voicePick">Voice</label><select id="voicePick">${list.map(x=>`<option value="${esc(x.voiceURI)}" ${cur&&cur.voiceURI===x.voiceURI?'selected':''}>${top.includes(x.voiceURI)?'⭐ ':''}${esc(x.name)} (${esc(x.lang)})${x.localService?'':' · online'}</option>`).join('')}</select>`:'<p class="note">No voices found yet. Wait a moment and tap “Refresh voices”.</p>'}
+ <div class="formgrid" style="margin-top:14px"><div><label>Speed: <span id="rateVal">${Number(state.rate).toFixed(2)}×</span></label><input type="range" id="vRate" min="0.5" max="1.3" step="0.05" value="${state.rate}"></div><div><label>Pitch: <span id="pitchVal">${(v.pitch||1).toFixed(2)}</span></label><input type="range" id="vPitch" min="0.7" max="1.5" step="0.05" value="${v.pitch||1}"></div><div><label>Volume: <span id="volVal">${Math.round((v.volume??1)*100)}%</span></label><input type="range" id="vVol" min="0.3" max="1" step="0.05" value="${v.volume??1}"></div></div>
+ <label for="vText" style="margin-top:14px">Preview words</label><input id="vText" value="Ship. Chip. Thin. The brave fox found a shiny shell by the sea.">
+ <div class="actions" style="margin-top:12px">${btn('▶ Preview','vPreview','primary')}${btn('⭐ Auto-pick best voice','vAuto','purple')}${btn('↻ Refresh voices','vRefresh','secondary')}${btn('Save & back','vSave','secondary')}</div>
+ <div class="pet-settings" style="margin-top:12px"><label><input type="checkbox" id="vPraise" ${state.praiseVoice?'checked':''}> Say praise words out loud after each answer</label></div></section>
+ <section class="panel"><h2>Want an even clearer voice? (iPad)</h2><ol class="steps"><li>Open the iPad <b>Settings</b> app.</li><li>Tap <b>Accessibility</b> → <b>Spoken Content</b> → <b>Voices</b> → <b>English</b>.</li><li>Pick a voice like <b>Ava</b> or <b>Samantha</b> and download the <b>Enhanced</b> or <b>Premium</b> version.</li><li>Come back here, tap <b>Refresh voices</b>, and pick it (it gets a ⭐).</li></ol><p class="muted">On a computer, Microsoft Edge “Natural” voices and Chrome’s “Google US English” are usually clearest. Sound tasks like /m/ are still best said by a grown-up.</p></section>`)}
+function voiceFromForm(){if(!$('#vRate'))return;state.rate=Number($('#vRate').value);state.voice.pitch=Number($('#vPitch').value);state.voice.volume=Number($('#vVol').value);if($('#voicePick'))state.voice.uri=$('#voicePick').value;state.praiseVoice=$('#vPraise').checked;save()}
+
+/* ---------- 2. PRAISE, POINTS, LEVELS, BADGES (effort-based, never tied to right/wrong) ---------- */
+const PRAISE=['Super effort!','Awesome trying!','You’re a word explorer!','Brain power!','Fantastic focus!','Way to go!','Rock star reader!','Keep shining!','Amazing!','You’ve got this!','High five!','Brilliant bravery!','Spectacular!','Nice work, explorer!','Wow-zers!','Superstar!','You’re on fire!','Magnificent!','Outstanding!','Terrific trying!','Marvelous!','Fabulous!','Unstoppable!','Champion effort!','Mega-awesome!','Cool thinking!','Brave reader!','Way to stick with it!','Fantastic!','Excellent energy!','Woo-hoo!','Incredible!','Ka-pow!','Dazzling!','Hooray!','Bravo!','Sensational!','Proud of you!','Look at you go!','Keep it up!','Sparkly smart!','Epic effort!','So brave!','Wonderful work!','Boom! Another one!'];
+const PRAISE_EMOJI=['🌟','⭐','🎉','🚀','🦄','🌈','💫','🏆','🔥','💎','🎈','👏','🥳','✨'];
+const LEVELS=[[0,'Reading Rookie','🐣'],[100,'Word Explorer','🧭'],[250,'Sound Seeker','🎵'],[450,'Story Scout','🔭'],[700,'Letter Legend','🔤'],[1000,'Phonics Pilot','✈️'],[1350,'Book Buccaneer','🏴‍☠️'],[1750,'Word Wizard','🧙'],[2200,'Reading Ranger','🤠'],[2700,'Story Superstar','🌟'],[3250,'Library Legend','📚'],[3850,'Reading Royalty','👑']];
+function levelOf(xp){let i=0;LEVELS.forEach((l,j)=>{if(xp>=l[0])i=j});const cur=LEVELS[i],nx=LEVELS[i+1];return {i,name:cur[1],icon:cur[2],next:nx,pct:nx?Math.round((xp-cur[0])/(nx[0]-cur[0])*100):100}}
+const doneDomains=()=>new Set(state.sessions.filter(s=>s.domain!=='observations').map(s=>s.domain));
+const BADGES=[
+ ['first','👣','First Steps','Finish your first quest',()=>doneDomains().size>=1],
+ ['three','🥉','Triple Trekker','Explore 3 different quests',()=>doneDomains().size>=3],
+ ['six','🥈','Half-way Hero','Explore 6 different quests',()=>doneDomains().size>=6],
+ ['ten','🥇','Quest Master','Explore 10 different quests',()=>doneDomains().size>=10],
+ ['all','🏆','Grand Champion','Explore all 19 quests',()=>doneDomains().size>=19],
+ ['sound','🧪','Sound Scientist','Finish Sound Island and Sound Lab',()=>doneDomains().has('phonological')&&doneDomains().has('phonemic')],
+ ['alien','👽','Alien Talker','Read the made-up alien words',()=>doneDomains().has('nonwords')],
+ ['speed','⚡','Speedy Namer','Finish Speed Safari',()=>doneDomains().has('ran')],
+ ['speller','✏️','Spelling Star','Finish Spell Workshop',()=>doneDomains().has('spelling')],
+ ['story','📚','Bookworm','Finish 2 story quests',()=>state.sessions.filter(s=>s.title).length>=2],
+ ['listen','🎧','Super Listener','Finish Listening Quest',()=>doneDomains().has('listening')],
+ ['worlds','🌍','World Traveler','Read stories in 3 different worlds',()=>new Set(state.sessions.filter(s=>s.title).map(s=>s.world)).size>=3],
+ ['fifty','🎯','Fifty Tries','Answer 50 questions',()=>state.answered>=50],
+ ['hundred','💯','Hundred Club','Answer 100 questions',()=>state.answered>=100],
+ ['days3','🔥','On a Roll','Play on 3 different days',()=>state.days.length>=3],
+ ['days7','🌈','Rainbow Streak','Play on 7 different days',()=>state.days.length>=7],
+ ['xp500','💎','Diamond Brain','Earn 500 stars',()=>state.xp>=500],
+ ['xp1500','🚀','Rocket Reader','Earn 1,500 stars',()=>state.xp>=1500]];
+function checkBadges(){const got=[];BADGES.forEach(([id,,name,,fn])=>{if(!state.badges[id]&&fn()){state.badges[id]=new Date().toISOString();got.push(id)}});save();return got}
+function addXP(n){const before=levelOf(state.xp).i;state.xp=(state.xp||0)+n;const today=new Date().toISOString().slice(0,10);if(!state.days.includes(today))state.days.push(today);save();return levelOf(state.xp).i>before}
+let praiseTimer=null;
+function praiseToast(pts,extra=''){let el=$('#praise');if(!el){el=document.createElement('div');el.id='praise';el.setAttribute('aria-live','polite');document.body.appendChild(el)}
+ const word=PRAISE[Math.floor(Math.random()*PRAISE.length)],emo=PRAISE_EMOJI[Math.floor(Math.random()*PRAISE_EMOJI.length)];
+ el.innerHTML=`<span class="pe">${emo}</span><strong>${esc(word)}</strong><span class="pts">+${pts} ⭐</span>${extra?`<small>${esc(extra)}</small>`:''}`;el.classList.remove('show');void el.offsetWidth;el.classList.add('show');
+ clearTimeout(praiseTimer);praiseTimer=setTimeout(()=>el.classList.remove('show'),1900);
+ if(state.praiseVoice&&petPrefs(state).voice)setTimeout(()=>sayText(word,{pitch:Math.min(2,(state.voice?.pitch||1)+.15)}),60)}
+function starPanel(){const L=levelOf(state.xp||0),earned=BADGES.filter(b=>state.badges[b[0]]);
+ return `<section class="panel stars"><div class="section-head" style="margin:0 0 8px"><h2>${L.icon} Level ${L.i+1}: ${L.name}</h2><span class="badge big">⭐ ${state.xp||0} stars</span></div><div class="progress tall"><div style="width:${L.pct}%"></div></div><p class="muted">${L.next?`${L.next[0]-(state.xp||0)} stars to <b>${L.next[2]} ${L.next[1]}</b>. Every try earns stars!`:'Top level reached! You are Reading Royalty!'}</p><div class="badgerow">${BADGES.map(b=>`<span class="bdg ${state.badges[b[0]]?'on':''}" title="${esc(b[2]+': '+b[3])}">${b[1]}</span>`).join('')}</div><div class="actions" style="margin-top:10px">${btn(`🏆 My trophies (${earned.length}/${BADGES.length})`,'trophies','purple')}</div></section>`}
+function renderTrophies(){const L=levelOf(state.xp||0);show(`<section class="panel center"><div class="bigemoji">${L.icon}</div><h1>${L.name}</h1><p class="badge big">⭐ ${state.xp||0} stars · ${state.answered||0} answers · ${state.days.length} play days</p><div class="progress tall" style="max-width:520px;margin:12px auto"><div style="width:${L.pct}%"></div></div></section>
+ <section class="panel"><h2>Badges</h2><div class="trophies">${BADGES.map(b=>`<div class="trophy ${state.badges[b[0]]?'on':''}"><span>${b[1]}</span><strong>${b[2]}</strong><small>${b[3]}</small><small>${state.badges[b[0]]?'Earned '+new Date(state.badges[b[0]]).toLocaleDateString():'Keep exploring!'}</small></div>`).join('')}</div></section>
+ <section class="panel"><h2>Levels</h2><div class="trophies">${LEVELS.map((l,i)=>`<div class="trophy ${L.i>=i?'on':''}"><span>${l[2]}</span><strong>${i+1}. ${l[1]}</strong><small>${l[0]} stars</small></div>`).join('')}</div><div class="actions" style="margin-top:14px">${btn('Back to quest map','pause','primary')}</div></section>`)}
+
+/* ---------- 3. LOCAL ERROR HINTS (preliminary; the outside AI does the real analysis) ---------- */
+const GRAPH=['eigh','tch','dge','igh','sh','ch','th','wh','ph','ck','ng','nk','qu','wr','kn','gh','ai','ay','ee','ea','oa','oe','ow','ou','oi','oy','oo','ew','ue','ie','ei','ey','au','aw','ar','or','er','ir','ur'];
+const DIGRAPHS=new Set(['sh','ch','th','wh','ph','ck','ng','nk','tch','dge','qu','wr','kn','gh']);
+const isVowelTok=t=>/^[aeiou]/.test(t)||['igh','eigh','ar','or','er','ir','ur'].includes(t)||(t==='y');
+const REVERSALS=[['b','d'],['p','q'],['b','p'],['d','q'],['m','w'],['n','u'],['f','t'],['s','z']];
+const VOICING=[['b','p'],['d','t'],['g','k'],['v','f'],['z','s'],['j','ch'],['th','f'],['th','d'],['th','t']];
+const pairIn=(list,a,b)=>list.some(([x,y])=>(x===a&&y===b)||(x===b&&y===a));
+function gTok(w){w=String(w).toLowerCase().replace(/[^a-z]/g,'');const out=[];let i=0;while(i<w.length){const g=GRAPH.find(g=>w.startsWith(g,i));if(g){out.push(g);i+=g.length}else{out.push(w[i]);i++}}return out}
+function align(a,b){const n=a.length,m=b.length,D=Array.from({length:n+1},(_,i)=>Array.from({length:m+1},(_,j)=>i?j?0:i:j));
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++){D[i][j]=Math.min(D[i-1][j]+1,D[i][j-1]+1,D[i-1][j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])D[i][j]=Math.min(D[i][j],D[i-2][j-2]+1)}
+ const ops=[];let i=n,j=m;while(i>0||j>0){if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]&&a[i-1]!==a[i-2]&&D[i][j]===D[i-2][j-2]+1){ops.unshift({op:'swap',t:a[i-2]+a[i-1],r:b[j-2]+b[j-1],pos:i-2});i-=2;j-=2}
+  else if(i>0&&j>0&&D[i][j]===D[i-1][j-1]+(a[i-1]===b[j-1]?0:1)){if(a[i-1]!==b[j-1])ops.unshift({op:'sub',t:a[i-1],r:b[j-1],pos:i-1});i--;j--}
+  else if(i>0&&D[i][j]===D[i-1][j]+1){ops.unshift({op:'del',t:a[i-1],pos:i-1});i--}else{ops.unshift({op:'ins',r:b[j-1],pos:i});j--}}
+ return {dist:D[n][m],ops}}
+const posName=(p,len)=>p<=0?'beginning':p>=len-1?'end':'middle';
+function skeleton(w){return w.toLowerCase().replace(/[^a-z]/g,'').replace(/ph/g,'f').replace(/ck/g,'k').replace(/c(?=[aou]|$)/g,'k').replace(/gh/g,'').replace(/wh/g,'w').replace(/^kn/,'n').replace(/^wr/,'r').replace(/[aeiouy]/g,'').replace(/(.)\1+/g,'$1')}
+let REALWORDS=null;
+function realWords(){if(!REALWORDS){REALWORDS=new Set((LEVELWORDS.join(' ')+' the said was does could would enough because people once two again their some come one have were want where what who from very any many friend thought right top tap map lap mop cap hat bat sat mat fat pat rat hot pot dot not got lot pig big dig wig fig sit hit bit fit kit pin tin win bin fin bun fun run sun gun nut cut hut but dog log fog hog bog jog hop pop shop chop ship chip chin shin thin then them this that with wish dish fish rich much such van fan man pan can ran ten hen pen men den red led fed bed net pet set wet get let jet vet bad sad mad dad had pad cub rub tub hug bug mug rug jug dug lip hip dip rip tip zip sip bag rag tag wag nag lag fox box six mix fix wax tax yes yet yell bell tell well fell sell shell spell smell will fill hill mill pill bill still stop step spot spit slip slap flip flop clip clap trip trap drip drop grip grab crab drum plum plan plant land hand sand band bend send lend mend tent went sent bent lent rent dent nest best rest test west jest pest vest list mist fist lost cost most post fast last past mast cast just must dust rust gust bust').split(/\s+/))}return REALWORDS}
+const SUFFIXES=['ing','ed','es','s','er','est','ful','less','ly','ness'];
+function analyzeWord(target,resp,mode){const t=String(target).toLowerCase().trim(),r=String(resp).toLowerCase().trim().replace(/[^a-z' -]/g,'');const hints=[];
+ if(!r)return {match:false,similarity:0,hints:[{type:'No response recorded'}]};
+ if(r===t)return {match:true,similarity:1,hints:[]};
+ const A=gTok(t),B=gTok(r),al=align(A,B),sim=Math.round((1-al.dist/Math.max(A.length,B.length,1))*100)/100;
+ if(r.split('').reverse().join('')===t&&t.length>2)hints.push({type:'Whole-word reversal',detail:`read “${t}” as “${r}” (backwards)`});
+ else if([...r].sort().join('')===[...t].sort().join(''))hints.push({type:'Sound/letter order (sequencing)',detail:'same letters in a different order'});
+ const sfx=SUFFIXES.find(s=>t.endsWith(s)&&t.length>s.length+2);if(sfx&&(r===t.slice(0,-sfx.length)||r===t.slice(0,-sfx.length-1)))hints.push({type:'Ending/suffix omitted (morphology)',detail:`left off “-${sfx}”`});
+ if(mode==='nonword'&&realWords().has(r))hints.push({type:'Lexicalization (made-up word read as a real word)',detail:`said the real word “${r}”`});
+ if(mode!=='nonword'&&mode!=='spell'&&realWords().has(r)&&sim<1)hints.push({type:'Real-word substitution',detail:`said a different real word “${r}”`});
+ for(const o of al.ops){const where=posName(o.pos,A.length);
+  if(o.op==='swap')hints.push({type:'Sound/letter order (sequencing)',detail:`“${o.t}” became “${o.r}” (${where})`});
+  else if(o.op==='sub'){let type='Consonant substitution';
+   if(isVowelTok(o.t)&&isVowelTok(o.r))type=(o.t.length>1||o.r.length>1)?'Vowel team / r-controlled vowel error':'Short-vowel confusion';
+   else if(pairIn(REVERSALS,o.t,o.r))type='Letter reversal / visual confusion (b-d, p-q…)';
+   else if(DIGRAPHS.has(o.t)||DIGRAPHS.has(o.r))type='Digraph error';
+   else if(pairIn(VOICING,o.t,o.r))type='Voiced/unvoiced sound confusion';
+   else if(isVowelTok(o.t)!==isVowelTok(o.r))type='Vowel/consonant substitution';
+   hints.push({type,detail:`“${o.t}” → “${o.r}” (${where})`})}
+  else if(o.op==='del'){let type='Sound omission';const prev=A[o.pos-1],next=A[o.pos+1];
+   if(o.t==='e'&&o.pos===A.length-1&&A.length>2)type='Silent-e (long vowel) pattern missed';
+   else if(!isVowelTok(o.t)&&((prev&&!isVowelTok(prev)&&prev.length===1)||(next&&!isVowelTok(next)&&next.length===1)))type='Consonant blend reduced';
+   else if(DIGRAPHS.has(o.t))type='Digraph omitted';
+   hints.push({type,detail:`left out “${o.t}” (${where})`})}
+  else hints.push({type:'Sound addition',detail:`added “${o.r}” (${posName(o.pos,A.length+1)})`})}
+ if(sim<.34&&!hints.some(h=>/reversal|order/i.test(h.type)))hints.push({type:'Unrelated response / possible guess',detail:`only ${Math.round(sim*100)}% similar`});
+ if(mode==='spell'&&skeleton(t)===skeleton(r))hints.push({type:'Phonetically close spelling (pattern/orthographic error)',detail:'consonant sounds are all there; vowel or spelling pattern differs'});
+ if(t.length===1&&r.length===1&&!hints.length)hints.push({type:'Letter naming error',detail:`${t}→${r}`});
+ const seen=new Set();return {match:false,similarity:sim,target_graphemes:A,response_graphemes:B,hints:hints.filter(h=>{const k=h.type+h.detail;if(seen.has(k))return false;seen.add(k);return true})}}
+function analyzeSeq(target,resp){const T=String(target).toLowerCase().split(/[\s,]+/).filter(Boolean),R=String(resp).toLowerCase().split(/[\s,]+/).filter(Boolean);if(!R.length)return {match:false,hints:[{type:'No response recorded'}]};
+ if(T.join(' ')===R.join(' '))return {match:true,hints:[]};const hints=[];const miss=T.filter(x=>!R.includes(x)),add=R.filter(x=>!T.includes(x));
+ if(!miss.length&&!add.length)hints.push({type:'Sequence order error',detail:`all items, wrong order: ${R.join(' ')}`});
+ if(miss.length)hints.push({type:'Item(s) omitted from sequence',detail:miss.join(', ')});if(add.length)hints.push({type:'Item(s) added/substituted',detail:add.join(', ')});
+ let k=0;while(k<T.length&&T[k]===R[k])k++;hints.push({type:'Correct span before first error',detail:`${k} of ${T.length}`});return {match:false,hints}}
+function autoCheck(q,resp,domainId){const t=String(q.answer||'').trim();if(!resp)return null;
+ const NUMW={zero:'0',one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10'};resp=String(resp).toLowerCase().replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten)\b/g,m=>/^\d/.test(t)||/^\d/.test(t.split(' ')[0])?NUMW[m]:m);
+ if(/^\d+$/.test(t))return {match:String(resp).trim()===t,hints:String(resp).trim()===t?[]:[{type:'Different number given',detail:resp}]};
+ if(/^[a-z]+$/i.test(t))return analyzeWord(t,resp,domainId==='nonwords'?'nonword':domainId==='spelling'?'spell':'word');
+ if(/^[a-z0-9]+( [a-z0-9]+)+$/i.test(t))return analyzeSeq(t,resp);
+ return {match:null,hints:[],note:'Open-ended answer: no automatic check. The AI report will judge it.'}}
+function hintHTML(res){if(!res)return '<span class="muted">Type what was said to see a quick check.</span>';if(res.note)return `<span class="muted">${esc(res.note)}</span>`;if(res.match)return '<span class="okline">✓ Matches the target exactly.</span>';
+ return `<strong>Quick check (preliminary):</strong><ul>${res.hints.map(h=>`<li><b>${esc(h.type)}</b>${h.detail?' · '+esc(h.detail):''}</li>`).join('')}</ul>`}
+
+/* ---------- 4. TASK SCREEN with parent "what did they say?" entry ---------- */
+const BEHAVIORS=['Hesitated (3+ sec)','Sounded it out','Self-corrected','Guessed','Asked to repeat','Needed a prompt','Off-task / distracted','Said “I don’t know”'];
+const MISCUE_TYPES=['Substituted (said another word)','Omitted (skipped word)','Inserted a word here','Self-corrected','Told the word by grown-up','Long pause (3+ sec)','Repeated word/phrase','Mispronounced'];
+const childName=()=>state.name?.trim()||'your child';
+renderTask=function(){let a=state.active,q=a.items[a.index],d=domain(a.id);if(!q){a.phase='end';save();setView('end');return}a.phase='task';save();selected='';localReplays=0;
+ PX.behaviors=new Set();PX.miscues={};PX.lastWord=null;PX.mode='error';PX.shownAt=new Date().toISOString();
+ const time=q.type==='ran'||q.type==='fluency',audio=!!q.script;let stimulus='';
+ if(q.type==='ran'){if(!q.grid){q.grid=shuffle(Array.from({length:30},(_,i)=>q.symbols[i%q.symbols.length]));save()}
+  stimulus=`<div class="note">Grown-up: first check the child can name each symbol: ${esc(q.symbols.join(' · '))}. Start the timer when naming begins. Stop when finished.</div><div class="ran">${q.grid.map(x=>'<span>'+esc(x)+'</span>').join('')}</div>`}
+ else if(q.type==='fluency')stimulus=`<p class="passage ${state.focus?'focus':''}">${esc(q.passage)}</p>`;
+ else if(q.stim)stimulus=`<div class="stimulus">${esc(q.stim)}</div>`;
+ if(audio)stimulus+=`<div class="center actions" style="justify-content:center">${btn('🔊 Play','playItem','purple big')}${btn('🐢 Slow','playSlow','secondary big')}</div><p class="muted center">A grown-up may read the script instead. Grown-ups should say single sounds like /m/ themselves.</p>`;
+ let body='';
+ if(q.type==='mc')body=`<div class="choicegrid">${q.options.map((o,i)=>`<button class="choice" data-choice="${i}">${esc(o)}</button>`).join('')}</div><div class="actions" style="margin-top:16px">${btn('Continue','submitChoice','primary big')}${btn('Read question aloud','readQuestion','secondary')}${btn('Skip','skip','secondary')}</div><details class="parent"><summary>Grown-up options</summary><p class="muted">If you helped choose an answer, record it as prompted.</p>${btn('Record as prompted','promptChoice','secondary')}</details>`;
+ else if(q.type==='spell')body=`<label for="spelling">Type what you hear. (Or write it on paper and a grown-up types exactly what was written.)</label><input id="spelling" class="bigin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type your spelling"><div class="actions" style="margin-top:12px">${btn('Continue','submitSpell','primary big')}${btn('Skip','skip','secondary')}</div>`;
+ if(q.type==='fluency'){const words=q.passage.split(/\s+/),total=words.length;
+  body+=`<div class="timer" id="clock">0:00</div><div class="actions" style="justify-content:center">${btn('▶ Start timer','timerStart','primary big')}${btn('■ Stop','timerStop','secondary big')}${btn('Reset','timerReset','secondary')}</div>
+  <details class="parent" ${state.parentOpen?'open':''} id="parentPanel"><summary>🔒 Grown-up: mark reading mistakes</summary>
+  <p class="muted">Tap a word ${childName()} misread or skipped. Then type what was actually said. Switch to 🏁 and tap the last word read when time is up.</p>
+  <div class="actions">${btn('❌ Mark mistakes','fmode:error','fm '+(PX.mode==='error'?'primary':'secondary'))}${btn('🏁 Mark last word read','fmode:last','fm secondary')}</div>
+  <div class="tapwords" id="tapwords">${words.map((w,i)=>`<button class="tw" data-action="word:${i}">${esc(w)}</button>`).join('')}</div>
+  <div id="miscueList"></div>
+  <div class="formgrid" style="margin:12px 0"><div><label>Words attempted (0–${total})</label><input id="attempted" type="number" min="0" max="${total}" value="${total}"></div><div><label>Errors</label><input id="errors" type="number" min="0" max="${total}" value="0"></div><div><label>Seconds (if not using timer)</label><input id="seconds" type="number" min="0.1" step="0.1" placeholder="Use timer"></div></div>
+  <label>Other notes</label><input id="response" placeholder="Expression, finger-pointing, lost place…">
+  <div class="behaviors">${BEHAVIORS.map(b=>btn(esc(b),'beh:'+b,'chip')).join('')}</div>
+  <div class="actions" style="margin-top:10px">${btn('Save reading result','submitTimed','primary big')}${btn('Skip','skip','secondary')}</div></details>`}
+ else if(q.type==='ran'){body+=`<div class="timer" id="clock">0:00</div><div class="actions" style="justify-content:center">${btn('▶ Start timer','timerStart','primary big')}${btn('■ Stop','timerStop','secondary big')}${btn('Reset','timerReset','secondary')}</div><details class="parent" ${state.parentOpen?'open':''} id="parentPanel"><summary>🔒 Grown-up timing and score</summary><div class="formgrid" style="margin:12px 0"><div><label>Attempted (0–30)</label><input id="attempted" type="number" min="0" max="30" value="30"></div><div><label>Errors</label><input id="errors" type="number" min="0" max="30" value="0"></div><div><label>Seconds (if not using timer)</label><input id="seconds" type="number" min="0.1" step="0.1" placeholder="Use timer"></div></div><label>What was said wrong? (e.g. “said b for d, row 2”)</label><input id="response" placeholder="Exact mistakes, skipped rows, pauses…"><div class="behaviors">${BEHAVIORS.map(b=>btn(esc(b),'beh:'+b,'chip')).join('')}</div><div class="actions" style="margin-top:10px">${btn('Save timing result','submitTimed','primary big')}${btn('Skip','skip','secondary')}</div></details>`}
+ else if(q.type==='manual'){const open=['language','writing'].includes(a.id)||/any|meaningful|coherent|record|copy/i.test(q.answer);
+  body+=`<details class="parent" ${state.parentOpen?'open':''} id="parentPanel"><summary>🔒 Grown-up scoring</summary>
+  ${audio?`<p><strong>Read aloud:</strong> ${esc(q.script)} ${btn('I read it aloud','parentRead','secondary small')}</p>`:''}
+  <p class="target"><span>Target answer</span><b>${esc(q.answer)}</b></p>
+  <label for="said">What did ${esc(childName())} say? Type it exactly, even if it is wrong or not a real word.</label>
+  ${open?`<textarea id="said" class="bigin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type their exact words"></textarea>`:`<input id="said" class="bigin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="e.g. sip  (for ship)">`}
+  <div class="actions" style="margin:8px 0">${open?'':btn('✓ Said it exactly right','saidRight','green small')}${btn('🤐 No answer','saidNone','secondary small')}</div>
+  <label for="sounds">Sounds you heard (optional) — separate with dashes</label><input id="sounds" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="e.g. s - i - p">
+  <div class="behaviors">${BEHAVIORS.map(b=>btn(esc(b),'beh:'+b,'chip')).join('')}</div>
+  <div class="autocheck" id="autoCheck">${hintHTML(null)}</div>
+  <details class="sub"><summary>Optional: your own error label (the AI will work this out for you)</summary><select id="error"><option value="">None / let the AI decide</option>${ERRORS.map(e=>'<option>'+esc(e)+'</option>').join('')}</select></details>
+  <div class="scorebuttons">${btn('✅ Correct (on own)','score:correct','green')}${btn('❌ Incorrect','score:incorrect','danger')}${btn('🔄 Self-corrected','score:self-corrected')}${btn('🙋 Needed prompting','score:prompted')}${btn('❓ Unsure / can’t score','score:uncertain')}${btn('⏭ Skip','skip','secondary')}</div></details>`}
+ show(`<div class="assessment"><div class="test-top"><h2>${d[3]} ${d[1]}</h2><span class="badge">⭐ ${state.xp||0}</span>${btn('Pause','pause','secondary')}</div><div class="progress"><div style="width:${a.index/a.items.length*100}%"></div></div><p class="muted">Activity ${a.index+1} of ${a.items.length} · No rush, do your best!</p><div class="testcard"><p class="prompt">${esc(q.prompt)}</p>${stimulus}${body}</div>${a.story&&a.id==='reading'?'<details class="panel" id="lookback"><summary>Look back at the story (optional)</summary><p class="passage">'+esc(a.story[1])+'</p></details>':''}</div>`);
+ itemStart=performance.now();if($('#lookback'))$('#lookback').addEventListener('toggle',e=>{if(e.target.open)localReplays++});
+ if($('#parentPanel'))$('#parentPanel').addEventListener('toggle',e=>{state.parentOpen=e.target.open;save()});
+ if($('#said'))$('#said').addEventListener('input',()=>{const r=autoCheck(q,$('#said').value,a.id);$('#autoCheck').innerHTML=hintHTML(r);document.querySelectorAll('.scorebuttons button').forEach(b=>b.classList.remove('suggest'));if(r&&r.match===true)$('[data-action="score:correct"]')?.classList.add('suggest');else if(r&&r.match===false)$('[data-action="score:incorrect"]')?.classList.add('suggest')});
+ if(time)interval=setInterval(()=>{if($('#clock'))$('#clock').textContent=timerLabel()},100)};
+function renderMiscues(){const q=state.active.items[state.active.index],words=q.passage.split(/\s+/);document.querySelectorAll('.tw').forEach((b,i)=>{b.classList.toggle('err',!!PX.miscues[i]);b.classList.toggle('last',PX.lastWord===i)});
+ const ids=Object.keys(PX.miscues).map(Number).sort((a,b)=>a-b);
+ $('#miscueList').innerHTML=ids.length?`<table class="mtable"><thead><tr><th>Word</th><th>What was said</th><th>Type</th></tr></thead><tbody>${ids.map(i=>`<tr><td><b>${esc(words[i])}</b></td><td><input data-msaid="${i}" value="${esc(PX.miscues[i].said)}" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="said…"></td><td><select data-mtype="${i}">${MISCUE_TYPES.map(t=>`<option ${PX.miscues[i].type===t?'selected':''}>${t}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table>`:'';
+ const counted=ids.filter(i=>/Substituted|Omitted|Told|Mispronounced/.test(PX.miscues[i].type)).length;if($('#errors'))$('#errors').value=counted;if(PX.lastWord!==null&&$('#attempted'))$('#attempted').value=PX.lastWord+1}
+app.addEventListener('input',e=>{const t=e.target;if(t.dataset.msaid!==undefined){PX.miscues[t.dataset.msaid].said=t.value}});
+app.addEventListener('change',e=>{const t=e.target;if(t.dataset.mtype!==undefined){PX.miscues[t.dataset.mtype].type=t.value;renderMiscues()}
+ if(view==='voice'&&['vRate','vPitch','vVol','voicePick','vPraise'].includes(t.id)){voiceFromForm()}});
+app.addEventListener('input',e=>{if(view!=='voice')return;if($('#rateVal'))$('#rateVal').textContent=Number($('#vRate').value).toFixed(2)+'×';if($('#pitchVal'))$('#pitchVal').textContent=Number($('#vPitch').value).toFixed(2);if($('#volVal'))$('#volVal').textContent=Math.round($('#vVol').value*100)+'%'});
+
+/* ---------- 5. SCORING wrapper: saves exact words, sounds, behaviors, hints; awards stars ---------- */
+const _scoreData=scoreData;
+scoreData=function(status,response,error,extra={}){const a=state.active,q=a.items[a.index];
+ const said=($('#said')?.value||'').trim(),sounds=($('#sounds')?.value||'').trim();
+ const add={target:q.answer,itemType:q.type,audioScript:q.script||'',stimulusShown:q.type==='fluency'?'(fluency passage)':q.type==='ran'?(q.grid||[]).join(' '):(q.stim||''),choices:q.options||null,behaviors:[...PX.behaviors],shownAt:PX.shownAt,taskPrompt:q.prompt};
+ if(said)add.said=said;if(sounds)add.sounds=sounds;
+ let resp=response||said;
+ const checkOn=q.type==='spell'?response:q.type==='manual'?said:'';
+ if(checkOn){const r=autoCheck(q,checkOn,a.id);if(r&&!r.note)add.autoHints=r}
+ state.answered=(state.answered||0)+1;const pts=status==='skipped'?3:10;const up=addXP(pts);
+ _scoreData(status,resp,error,{...add,...extra});
+ praiseToast(pts,up?'LEVEL UP! '+levelOf(state.xp).icon+' '+levelOf(state.xp).name:'')};
+const _action=action;
+action=function(a){const s=state.active,q=s?.items[s.index];
+ if(a.startsWith('beh:')){const b=a.slice(4);PX.behaviors.has(b)?PX.behaviors.delete(b):PX.behaviors.add(b);document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',PX.behaviors.has(c.dataset.action.slice(4))));return}
+ if(a.startsWith('fmode:')){PX.mode=a.slice(6);document.querySelectorAll('.fm').forEach(b=>{const on=b.dataset.action===a;b.classList.toggle('primary',on);b.classList.toggle('secondary',!on)});return}
+ if(a.startsWith('word:')){const i=Number(a.slice(5));if(PX.mode==='last'){PX.lastWord=PX.lastWord===i?null:i}else{if(PX.miscues[i])delete PX.miscues[i];else PX.miscues[i]={said:'',type:MISCUE_TYPES[0]}}renderMiscues();return}
+ switch(a){
+  case 'saidRight':if($('#said')){$('#said').value=q.answer;$('#said').dispatchEvent(new Event('input'))}return;
+  case 'saidNone':if($('#said')){$('#said').value='(no response)';PX.behaviors.add('Said “I don’t know”')}return;
+  case 'playItem':if(!q)return;if(s.id==='phonemic'&&q.script.includes('Parent:')){alert('For clear single sounds, the grown-up should say this one out loud.');return}localReplays++;sayText(s.id==='spelling'?`${q.script}. ... ${q.script}.`:q.script);return;
+  case 'playSlow':if(!q)return;if(s.id==='phonemic'&&q.script.includes('Parent:')){alert('For clear single sounds, the grown-up should say this one out loud.');return}localReplays++;sayText(q.script,{rate:Math.max(.45,Number(state.rate)*.7)});return;
+  case 'submitTimed':{const words=q.type==='fluency'?q.passage.split(/\s+/):null;const m=words?Object.keys(PX.miscues).map(Number).sort((x,y)=>x-y).map(i=>({word_index:i+1,expected_word:words[i].replace(/[^\w'’-]/g,''),said:PX.miscues[i].said||'',type:PX.miscues[i].type})):[];
+   const at=Number($('#attempted').value),er=Number($('#errors').value),sec=Number($('#seconds').value)||elapsed(),max=q.type==='ran'?30:words.length;
+   if(!Number.isInteger(at)||!Number.isInteger(er)||at<0||at>max||er<0||er>at||sec<=0){alert('Enter attempted, errors and a time (use the timer or type seconds).');return}
+   scoreData('timed',$('#response').value,'',{attempted:at,errors:er,correctWords:at-er,timedSeconds:Math.round(sec*10)/10,miscues:m,lastWordRead:PX.lastWord!==null&&words?words[PX.lastWord]:null});return}
+  case 'voice':settings();recordContext();setView('voice');return;
+  case 'vPreview':voiceFromForm();sayText($('#vText')?.value||'Hello!');return;
+  case 'vAuto':{state.voice.uri='';loadVoices();const best=pickVoice();if(best)state.voice.uri=best.voiceURI;save();renderVoice();sayText('Hi! This is the clearest voice I found.');return}
+  case 'vRefresh':loadVoices();renderVoice();return;
+  case 'vSave':voiceFromForm();setView('map');return;
+  case 'trophies':setView('trophies');return;
+  case 'aiAll':settings();downloadPacket(null);return;
+  case 'aiCopyAll':copyPacket(null);return;
+  case 'aiShareAll':sharePacket(null);return;
+  case 'aiLast':{const ls=state.sessions.filter(x=>x.domain!=='observations').at(-1);if(ls)downloadPacket([ls.id]);return}
+  case 'copyPrompt':copyText(LLM_PROMPT_SHORT,'Prompt copied!');return;
+  case 'csv':csvPlus();return;
+ }
+ if(a.startsWith('aiOne:')){downloadPacket([a.slice(6)]);return}
+ _action(a)};
+const _setView=setView;
+setView=function(v){if(v==='voice'){view=v;renderVoice()}else if(v==='trophies'){view=v;renderTrophies()}else _setView(v)};
+const _finish=finish;
+finish=function(next){const a=state.active;if(!a)return;const isNew=!getSession(a.id);const pts=50+(isNew?25:0);const up=addXP(pts);_finish(next);const got=checkBadges();PX.lastAward={pts,up,got};insertAward()};
+function insertAward(){const c=$('.pet-celebration');if(!c||!PX.lastAward)return;const {pts,up,got}=PX.lastAward,L=levelOf(state.xp);const div=document.createElement('div');div.className='award';
+ div.innerHTML=`<div class="award-pts">+${pts} ⭐ stars!</div>${up?`<div class="award-up">LEVEL UP! ${L.icon} ${esc(L.name)}</div>`:''}${got.map(id=>{const b=BADGES.find(x=>x[0]===id);return `<div class="award-badge"><span>${b[1]}</span> New badge: <b>${esc(b[2])}</b></div>`}).join('')}<div class="progress tall" style="max-width:440px;margin:8px auto"><div style="width:${L.pct}%"></div></div>`;
+ c.querySelector('h1')?.after(div);
+ const g=document.createElement('details');g.className='parent no-print';g.innerHTML=`<summary>Grown-ups: AI report file for this quest</summary><p class="muted">Download this quest’s data, then upload it to ChatGPT, Claude or Gemini.</p><div class="actions">${btn('📤 Download this quest (JSON)','aiLast','secondary')}</div>`;c.appendChild(g);
+ if(up||got.length)setTimeout(()=>petSayText(up?`Level up! You are now a ${L.name}!`:`You earned a new badge!`),2600)}
+const _renderMap=renderMap;
+renderMap=function(){_renderMap();const h=$('.hero');if(h)h.insertAdjacentHTML('afterend',starPanel())};
+const _renderReport=renderReport;
+renderReport=function(){_renderReport();const first=$('section.panel.no-print');if(first){first.insertAdjacentHTML('afterend',aiPanel());const acts=first.querySelector('.actions:last-of-type');acts?.insertAdjacentHTML('beforeend',btn('🔊 Voice studio','voice','secondary'))}};
+function aiPanel(){const ss=state.sessions.filter(s=>s.domain!=='observations');
+ return `<section class="panel no-print ai"><div class="section-head" style="margin:0 0 8px"><h2>🤖 AI analysis report</h2><span class="badge">Free · you choose the AI</span></div>
+ <ol class="steps"><li>Tap <b>Download full report file</b> (or one quest below).</li><li>Open ChatGPT, Claude or Gemini and attach the file.</li><li>Paste the prompt below and send. The file tells the AI exactly how to find the errors and write a full report.</li></ol>
+ <div class="actions">${btn('📤 Download full report file','aiAll','primary')}${btn('📋 Copy file text','aiCopyAll','secondary')}${navigator.share?btn('📲 Share / Save to Files','aiShareAll','secondary'):''}</div>
+ <label style="margin-top:14px">Prompt to paste with the file</label><div class="copybox"><code>${esc(LLM_PROMPT_SHORT)}</code>${btn('Copy','copyPrompt','secondary small')}</div>
+ ${ss.length?`<details style="margin-top:12px"><summary><b>One quest at a time</b> (${ss.length})</summary><div class="qlist">${ss.slice().reverse().map(s=>`<div><span>${esc(new Date(s.completed).toLocaleDateString())} · ${esc(domain(s.domain)?.[1]||s.domain)}${s.title?' · '+esc(s.title):''}</span>${btn('📤 JSON','aiOne:'+s.id,'secondary small')}</div>`).join('')}</div></details>`:'<p class="muted">Finish a quest to make a report file.</p>'}
+ <p class="muted">The file includes ${esc(childName())}’s answers and your notes. Only share it with an AI or person you trust.</p></section>`}
+
+/* ---------- 6. AI ANALYSIS PACKET (JSON) ---------- */
+const LLM_PROMPT_SHORT='I attached a Reading Quest data file for my child. Please open it and follow the "READ_ME_FIRST_instructions_for_AI" section exactly. Analyze every response, find the specific reading errors, score each skill area, and write the full professional report with specific examples and recommendations.';
+const DOMAIN_INFO={phonological:['Rhyme, syllable blending/deletion, compound words','CTOPP-2 / PAST style'],phonemic:['Individual phoneme isolation, blending, segmenting, deletion, substitution','CTOPP-2 / PAST style'],alphabet:['Upper/lower-case letter naming','DIBELS 8 LNF style (untimed here)'],phonics:['Grapheme-phoneme correspondence for consonants, short/long vowels, digraphs, vowel teams, r-controlled vowels','DIBELS / WRMT style'],words:['Real-word decoding (accuracy, untimed)','TOWRE-2 SWE / WJ IV Letter-Word ID style'],nonwords:['Pseudoword decoding: pure phonics with no meaning cues','TOWRE-2 PDE / WJ IV Word Attack / DIBELS NWF style'],sight:['Irregular high-frequency word recognition','Sight-word inventories'],ran:['Rapid automatized naming (letters, numbers, objects): speed of retrieval','RAN/RAS / CTOPP-2 RAN style'],memory:['Phonological short-term memory: digits forward, nonword repetition, word lists','CTOPP-2 memory style'],working:['Working memory: digits/words backward, multi-step directions','WISC/WJ style'],orthography:['Orthographic knowledge: choosing correct spelling among homophonic options','Orthographic choice tasks'],spelling:['Encoding / spelling from dictation','WIAT-4 / TOWL spelling style'],fluency:['Oral reading fluency: words correct per minute, miscues','DIBELS 8 ORF / GORT-5 style'],reading:['Silent reading comprehension of a high-interest passage','GORT-5 / WIAT-4 style'],listening:['Listening comprehension of a different passage (compare with reading)','WIAT-4 / TILLS style'],morphology:['Prefixes, suffixes, base words, compounds','Morphological awareness tasks'],language:['Vocabulary and expressive oral language','TILLS / CELF style'],speed:['Visual matching / processing speed (supplemental)','WJ IV visual matching style'],writing:['Copying, dictated sentence, written expression (scored on paper)','TOWL / WIAT-4 style'],observations:['Parent observation checklist','Background history']};
+const LLM_INSTRUCTIONS={
+ role:'You are an experienced educational diagnostician / reading specialist (structured literacy, speech-language and dyslexia screening background). Write for a parent who is NOT an expert, but keep the report professional enough to share with a teacher, reading specialist, or evaluator.',
+ what_this_file_is:'Data exported from "Reading Quest: Adventure Academy PLUS", an informal, game-based reading skills screener used at home. A parent ran each activity and typed exactly what the child said (field "parent_typed_exact_response" and optionally "parent_typed_sounds"). Items are original and NOT normed. This is informal screening, not a diagnosis.',
+ critical_rules:[
+  'Use ONLY the data in this file. Never invent responses, scores, norms, or history. If something is missing, say so.',
+  'The parent is not trained in phonetics. Their typed responses are approximate spellings of what they HEARD. Interpret them phonetically (e.g. "sip" for target "ship" means /s/ was said for /ʃ/; "hop" for "hope" means a short vowel was used instead of long). If a typed response is ambiguous, list the most likely interpretation and note the uncertainty.',
+  'Do your OWN error analysis for every item. The field "app_auto_hints" is a rough letter-based guess made by the app; confirm or correct it, never just copy it.',
+  'Treat articulation (speech-sound) differences and dialect as possible explanations before calling something a reading error (e.g. w for r, f for th in an otherwise correct reading). Flag these as "possible speech/articulation, consider speech-language screening" rather than decoding errors.',
+  'Prompted, skipped and uncertain items are NOT counted as independent correct. Self-corrections count as correct but are noted (they are a strength: self-monitoring).',
+  'Do not state or imply a diagnosis of dyslexia or any disability. You may say a pattern is "consistent with characteristics sometimes seen in dyslexia" and recommend formal evaluation when warranted.',
+  'Consider the session context: interest ratings, familiarity, fatigue, distractions, time of day, behavior notes. Low interest or fatigue can depress scores.',
+  'Grade setting ("grade_level_setting") is the difficulty level chosen by the parent for word lists, not necessarily the child’s grade. The child\'s actual grade is in student.actual_grade if provided.'],
+ step_by_step_method:[
+  '1. Read student, parent_observations and all sessions first to understand context.',
+  '2. For EVERY item with a target word/sound: write the target in simple phonemes (use slashes, e.g. /ʃ/ /ɪ/ /p/, plus a kid-friendly spelling like "sh-i-p"), then the child\'s response the same way, then line them up sound-by-sound.',
+  '3. Classify each mismatch using the error_categories list. One item can have several errors. Note position (beginning / middle / end of word) and the exact grapheme involved (e.g. "sh" digraph read as "s").',
+  '4. For oral reading fluency, use "miscues" (word, what was said, miscue type), attempted, errors and seconds. Compute words correct per minute (WCPM) = (attempted − errors) × 60 ÷ seconds, and accuracy % = (attempted − errors) ÷ attempted. Report WCPM and accuracy. You may mention widely published oral reading fluency benchmark ranges (e.g. Hasbrouck & Tindal 2017) for the child\'s actual grade and season only as rough context, clearly stating this passage is not a standardized probe.',
+  '5. For rapid naming (RAN), compute items per second and note errors; slow naming with accurate responses is a meaningful pattern.',
+  '6. For memory/working-memory items, report longest correct span forward and backward and the type of errors (omission, order, substitution).',
+  '7. For multiple-choice comprehension, compare reading comprehension vs listening comprehension, taking interest/familiarity and look-backs (replays) into account. Listening much stronger than reading suggests decoding is limiting comprehension.',
+  '8. Compare real-word decoding vs made-up-word decoding. Much weaker pseudoword reading suggests weak phonics/decoding (relying on memory or guessing). Lexicalizations (nonword read as a real word) suggest guessing from visual memory.',
+  '9. Tally errors by category across ALL tasks. Identify the 3–6 most important patterns with exact examples (target → response).',
+  '10. Score each domain (see scoring). Then write the report.'],
+ error_categories:{
+  'Phoneme substitution - consonant':'A consonant sound replaced by another (cat→"bat").',
+  'Voiced/voiceless confusion':'b/p, d/t, g/k, v/f, z/s, j/ch.',
+  'Phoneme omission':'A sound left out; note position (initial, medial, final). Final-sound omissions are common.',
+  'Consonant blend reduction':'One sound of a cluster dropped (stop→"top", frog→"fog", jump→"jup").',
+  'Phoneme addition / insertion':'An extra sound added (sun→"sund").',
+  'Sequencing / transposition':'Sounds or letters in the wrong order (ask→"aks", from→"form"; spoon → "snoop"); includes whole-word reversals (was/saw).',
+  'Letter reversal / visual confusion':'b/d, p/q, m/w, n/u in naming, reading or spelling.',
+  'Short-vowel confusion':'One short vowel for another (bed→"bid", pit→"pet").',
+  'Long/short vowel and silent-e (VCe)':'Ignoring the magic-e (hope→"hop") or over-applying it.',
+  'Vowel team error':'ai, ay, ee, ea, oa, ow, ou, oi, oy, oo, igh etc. misread.',
+  'R-controlled vowel error':'ar, or, er, ir, ur misread.',
+  'Digraph error':'sh, ch, th, wh, ph, ck, ng, tch misread as a single letter sound or another digraph (ship→"sip", chat→"cat", thin→"tin").',
+  'Morphological / ending error':'Suffix or prefix dropped or changed (jumped→"jump", helpful→"help").',
+  'Multisyllabic breakdown':'Errors on longer words: syllable omitted or scrambled (basket→"bask").',
+  'Lexicalization':'Pseudoword read as a real word (mip→"map").',
+  'Irregular/sight-word error':'Tricky words read phonetically or confused (said→"sayed", was→"saw").',
+  'Whole-word substitution / guessing':'A visually similar or contextually guessed word with little sound overlap (house→"horse"; first-letter guessing).',
+  'Phonological manipulation error':'In oral tasks: could not isolate, delete, blend or substitute a sound (e.g. smile without /s/ → "smile").',
+  'Rhyme/syllable error':'Incorrect rhyme or syllable count.',
+  'Memory span / order error':'Items dropped or reordered in repetition tasks.',
+  'Hesitation / slow retrieval':'Long pauses, sounding out laboriously, slow RAN; use behavior notes and response_seconds.',
+  'Self-correction (positive)':'Child fixed their own error; a sign of self-monitoring.',
+  'Possible articulation / dialect difference':'Consistent speech-sound pattern not related to print (w/r, f/th, lisp). Recommend speech-language input if persistent.',
+  'No response':'Child did not answer.'},
+ scoring:{
+  per_domain:'For each domain report: items given, independent correct, self-corrected, prompted, incorrect, skipped/uncertain, independent accuracy % (correct+self-corrected ÷ scored items). Report median response_seconds when available.',
+  rating_scale:'Give each domain an informal rating using these bands (NOT standardized): Strength (≥90% independent accuracy and not slow), Developing (75–89% or accurate but slow), Area of concern (50–74%), Significant concern (<50%). For fluency and RAN use rate and accuracy together and explain. Always show the raw numbers next to any rating.',
+  confidence:'For each domain say how confident you are (high / medium / low) based on number of items, missing data, and context (fatigue, low interest, distractions).'},
+ report_outline:[
+  '1. Title, child nickname, dates of activities, who administered (parent at home), and a one-paragraph disclaimer: informal screening, not a diagnosis.',
+  '2. Summary at a glance: 4–6 plain-language bullet points a parent can understand in 30 seconds.',
+  '3. Background and testing conditions: parent observations, interests, attention/fatigue notes, voice/audio settings if relevant.',
+  '4. Results table: domain | what it measures | raw score | accuracy/rate | informal rating | confidence.',
+  '5. Detailed error analysis: for each important pattern, explain it in plain words, name the skill/rule involved (e.g. "the sh digraph makes one sound /sh/"), and give every specific example from the data (target → what the child said).',
+  '6. Strengths: be specific and warm (e.g. self-corrections, strong listening comprehension, good effort).',
+  '7. Pattern interpretation: how the findings fit together (e.g. phonemic awareness ↔ decoding ↔ spelling ↔ fluency ↔ comprehension; reading vs listening; real vs pseudowords; RAN/speed). State whether the overall profile includes characteristics associated with dyslexia, other possibilities to consider (attention, language, vision/hearing, articulation, lack of instruction, low interest), and the level of concern.',
+  '8. Recommendations: (a) home practice — 5–10 concrete, game-like activities targeting the exact errors found, with sample words; (b) school/teacher supports and accommodations to ask about; (c) intervention approaches to ask about (structured literacy / Orton-Gillingham-based, explicit systematic phonics, phonemic awareness training, morphology instruction, fluency practice); (d) whether and how to request a formal evaluation (school psycho-educational evaluation in writing, speech-language evaluation, vision/hearing check) and which skills to mention; (e) what to re-check and when (e.g. re-screen in 6–8 weeks).',
+  '9. Targeted next-practice word lists: group the exact patterns missed (e.g. sh/ch/th digraphs, VCe, blends) with 8–12 practice words each.',
+  '10. Glossary of any technical terms used, in kid-simple parent language.',
+  '11. Item-by-item appendix table: domain | target | child said | sounds | correct? | error type(s) | notes.'],
+ output_format:'Write the report in clean Markdown with headings and tables (easy to paste into a document or print). Use a warm, encouraging, strengths-first tone. Avoid jargon in the summary; define terms when you use them. After the report, also give a short machine-readable JSON block named "analysis_summary" with per-domain scores, ratings and the top error categories, so progress can be compared over time.',
+ when_comparing_multiple_dates:'If the same domain appears on different dates, show change over time and note whether errors are decreasing.'};
+function domainSummary(logs,dId){const rows=logs.filter(l=>l.domain===dId);if(!rows.length)return null;const c=k=>rows.filter(l=>l.status===k).length;const scored=c('correct')+c('incorrect')+c('self-corrected');const secs=rows.map(l=>l.seconds).filter(x=>typeof x==='number').sort((a,b)=>a-b);
+ const o={items_logged:rows.length,independent_correct:c('correct'),self_corrected:c('self-corrected'),incorrect:c('incorrect'),prompted:c('prompted'),uncertain:c('uncertain'),skipped:c('skipped'),independent_accuracy_percent:scored?Math.round((c('correct')+c('self-corrected'))/scored*100):null,median_response_seconds:secs.length?secs[Math.floor(secs.length/2)]:null};
+ const t=rows.filter(l=>l.status==='timed');if(t.length)o.timed_results=t.map(l=>({attempted:l.attempted,errors:l.errors,correct:l.correctWords,seconds:l.timedSeconds,per_minute_correct:l.timedSeconds?Math.round(l.correctWords*600/l.timedSeconds)/10:null}));return o}
+const STATUS_TEXT={correct:'correct (independent)',incorrect:'incorrect','self-corrected':'self-corrected (counts as correct)',prompted:'needed prompting (not independent)',uncertain:'uncertain / not scorable',skipped:'skipped',timed:'timed task (see timing)'};
+function itemOut(l){const o={item_number:l.item,item_type:l.itemType||null,task_directions:l.taskPrompt||l.prompt,shown_on_screen:l.stimulusShown!==undefined?l.stimulusShown:l.stim,spoken_prompt_audio_script:l.audioScript||null,target_answer:l.target??l.expected,answer_choices:l.choices||undefined,child_response_typed_or_selected:l.itemType==='spell'||l.itemType==='mc'?l.response:undefined,parent_typed_exact_response:l.said??(l.itemType!=='mc'&&l.itemType!=='spell'&&l.response?l.response:null),parent_typed_sounds:l.sounds||null,parent_score:STATUS_TEXT[l.status]||l.status,parent_error_label:l.error||null,observed_behaviors:l.behaviors?.length?l.behaviors:undefined,response_seconds:l.seconds,audio_replays_or_lookbacks:l.replays,shown_at:l.shownAt||null,answered_at:l.date};
+ if(l.status==='timed')o.timing={attempted:l.attempted,errors:l.errors,correct:l.correctWords,seconds:l.timedSeconds,notes:l.response||null,last_word_read:l.lastWordRead||undefined};
+ if(l.miscues?.length)o.miscues=l.miscues;if(l.autoHints)o.app_auto_hints={note:'Rough letter-based guess by the app. Verify phonetically.',...l.autoHints};
+ Object.keys(o).forEach(k=>o[k]===undefined&&delete o[k]);return o}
+function buildPacket(ids){const sess=state.sessions.filter(s=>s.domain!=='observations'&&(!ids||ids.includes(s.id)));const sid=new Set(sess.map(s=>s.id));const logs=state.logs.filter(l=>sid.has(l.sessionId));
+ const allCats={};logs.forEach(l=>(l.autoHints?.hints||[]).forEach(h=>{allCats[h.type]=(allCats[h.type]||0)+1}));
+ const v=pickVoice();
+ return {READ_ME_FIRST_instructions_for_AI:LLM_INSTRUCTIONS,
+  packet_info:{app:'Reading Quest: Adventure Academy PLUS',app_version:PLUS_VERSION,exported_at:new Date().toISOString(),scope:ids?(ids.length===1?'single quest':'selected quests'):'all quests (overall)',quests_included:sess.length,responses_included:logs.length,disclaimer:'Informal, unvalidated home screening. Not a diagnosis. No norms.'},
+  student:{nickname:state.name||null,actual_grade:state.actualGrade||null,word_list_difficulty_setting:['K','Grade 1-style','Grade 2-style','Grade 3-style','Grade 4-style','Grade 5-style'][state.grade],motivation:{stars:state.xp||0,level:levelOf(state.xp||0).name,badges:Object.keys(state.badges||{}),play_days:state.days?.length||0}},
+  parent_observations:{checked:observations.filter((o,i)=>state.observations[i]),notes:state.notes||null},
+  display_and_audio_settings:{passage_font_px:state.size,letter_spacing_px:state.spacing,narrow_column:!!state.focus,speech_rate:state.rate,voice:v?v.name:null},
+  summary_by_domain:Object.fromEntries(DOMAINS.map(d=>[d[2],domainSummary(logs,d[0])]).filter(x=>x[1])),
+  app_auto_hint_tally:allCats,
+  sessions:sess.map(s=>{const info=DOMAIN_INFO[s.domain]||[];return {session_id:s.id,quest_name:domain(s.domain)?.[1],skill_area:domain(s.domain)?.[2],what_it_measures:info[0],task_style_inspired_by:info[1],completed_at:s.completed,word_list_difficulty_setting:s.grade,story_world:WORLDS.find(w=>w.id===s.world)?.name,story_title:s.title||null,story_text:s.title?(Object.values(STORIES).flat().find(x=>x[0]===s.title)||[])[1]:undefined,interest_before_1to5:s.interest??null,enjoyment_after_1to5:s.afterInterest??null,topic_familiarity:s.familiarity||null,story_reading_or_listening_seconds:s.storySeconds??null,story_replays:s.storyReplays??null,session_context_notes:s.context||null,fluency_passage:s.domain==='fluency'?FLUENCY_PASSAGE:undefined,items:logs.filter(l=>l.sessionId===s.id).map(itemOut)}})}}
+const FLUENCY_PASSAGE='A small dog sat beside a blue gate. A girl named Kim walked past the gate and heard a soft bark. She stopped to look. The dog had a red ball in its mouth. Kim tossed the ball across the yard. The dog ran after it and brought it back. Kim smiled as they played again and again.';
+function packetName(ids){const n=(state.name||'student').replace(/[^\w-]+/g,'_');const d=new Date().toISOString().slice(0,10);if(!ids)return `ReadingQuest_${n}_ALL_${d}.json`;const s=state.sessions.find(x=>x.id===ids[0]);return `ReadingQuest_${n}_${(domain(s?.domain)?.[1]||'quest').replace(/\W+/g,'')}_${d}.json`}
+function downloadPacket(ids){if(!state.logs.length){alert('Finish at least one quest first.');return}download(JSON.stringify(buildPacket(ids),null,2),packetName(ids),'application/json')}
+function toast(msg){let el=$('#praise');if(!el){el=document.createElement('div');el.id='praise';document.body.appendChild(el)}el.innerHTML=`<span class="pe">✅</span><strong>${esc(msg)}</strong>`;el.classList.remove('show');void el.offsetWidth;el.classList.add('show');clearTimeout(praiseTimer);praiseTimer=setTimeout(()=>el.classList.remove('show'),2200)}
+function copyText(t,msg){const done=()=>toast(msg);if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(done,()=>fallbackCopy(t,done));else fallbackCopy(t,done)}
+function fallbackCopy(t,done){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch{alert('Could not copy. Use Download instead.')}ta.remove()}
+function copyPacket(ids){if(!state.logs.length){alert('Finish at least one quest first.');return}copyText(JSON.stringify(buildPacket(ids),null,2),'Report data copied! Paste it into the AI chat.')}
+async function sharePacket(ids){if(!state.logs.length){alert('Finish at least one quest first.');return}try{const f=new File([JSON.stringify(buildPacket(ids),null,2)],packetName(ids),{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:'Reading Quest report data'});else downloadPacket(ids)}catch(e){if(e.name!=='AbortError')downloadPacket(ids)}}
+function csvPlus(){const cols=['date','sessionId','domain','grade','world','item','prompt','stim','target','response','said','sounds','status','error','behaviors','autoHintTypes','seconds','replays','attempted','errors','correctWords','timedSeconds','miscues'];const cell=x=>{let s=Array.isArray(x)?x.map(m=>typeof m==='object'?`${m.expected_word}→${m.said}(${m.type})`:m).join('; '):String(x??'');if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};download([cols.join(','),...state.logs.map(l=>cols.map(k=>cell(k==='autoHintTypes'?(l.autoHints?.hints||[]).map(h=>h.type):k==='target'?(l.target??l.expected):l[k])).join(','))].join('\r\n'),'reading-quest-responses.csv','text/csv')}
+
+/* ---------- 7. Header nav + actual grade field + start ---------- */
+$('#goVoice').onclick=()=>{settings();recordContext();setView('voice')};$('#goTrophies').onclick=()=>{recordContext();setView('trophies')};
+settings=function(){if($('#name')){state.name=$('#name').value;state.grade=Number($('#grade').value);state.size=Number($('#size').value);state.spacing=Number($('#spacing').value);if($('#rate'))state.rate=Number($('#rate').value);state.dark=$('#dark').checked;state.focus=$('#focus').checked;if($('#actualGrade'))state.actualGrade=$('#actualGrade').value;save();applySettings()}};
+const _rr=renderReport;renderReport=function(){_rr();$('#rate')?.closest('div')?.remove();const g=$('#grade');if(g&&!$('#actualGrade'))g.closest('div').insertAdjacentHTML('beforebegin',`<div><label for="actualGrade">Child’s actual grade (for the AI report)</label><select id="actualGrade">${['','Pre-K','Kindergarten','1st grade','2nd grade','3rd grade','4th grade','5th grade','6th grade'].map(x=>`<option ${state.actualGrade===x?'selected':''} value="${x}">${x||'Not set'}</option>`).join('')}</select></div>`)};
+app.addEventListener('change',e=>{if(e.target.id==='actualGrade'){state.actualGrade=e.target.value;save()}});
+checkBadges();state.pet=petPrefs(state);applySettings();setView('map');
+
+</script>
+</body></html>
